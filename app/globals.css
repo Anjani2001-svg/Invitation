@@ -1,32 +1,32 @@
 @import "tailwindcss";
 
-/* UPDATED: warm ivory paper, mushroom/taupe and espresso ink, sampled from the pearl reference.
+/* V2: warm pearl ivory, natural olive green and muted champagne details.
    Keep the existing semantic colour names so every existing component still works. */
 @theme inline {
   --color-ivory: #f5f1eb;
   --color-paper: #e9e2d8;
-  --color-sage: #958779;
-  --color-sage-dark: #5d4e41;
-  --color-sage-deep: #44372e;
-  --color-sage-light: #e7ddd1;
-  --color-gold: #998571;
-  --color-gold-deep: #705c48;
+  --color-sage: #858b60;
+  --color-sage-dark: #505b35;
+  --color-sage-deep: #354125;
+  --color-sage-light: #e5e8d9;
+  --color-gold: #9b896d;
+  --color-gold-deep: #756448;
   --color-gold-light: #ddd0c0;
   --color-gold-mist: #eee6dc;
-  --color-line: #c5b8a8;
-  --color-charcoal: #3f342c;
-  --color-muted: #63554a;
+  --color-line: #b2b79b;
+  --color-charcoal: #33382b;
+  --color-muted: #55584a;
   --font-serif: var(--font-cormorant);
   --font-sans: var(--font-inter);
 }
 
 :root { color-scheme: light; scroll-behavior: smooth; }
 * { box-sizing: border-box; }
-::selection { background: #ddd0c0; color: #44372e; }
+::selection { background: #dce0cb; color: #354125; }
 body { min-height: 100%; margin: 0; background: #f5f1eb; }
 button, input, textarea, select { font: inherit; }
 button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
-:focus-visible { outline: 2px solid #705c48; outline-offset: 4px; }
+:focus-visible { outline: 2px solid #505b35; outline-offset: 4px; }
 section[id] { scroll-margin-top: 5rem; }
 #home:focus { outline: none; }
 
@@ -34,6 +34,8 @@ section[id] { scroll-margin-top: 5rem; }
 .intro-shell {
   position: fixed;
   inset: 0;
+  width: 100%;
+  height: 100dvh;
   z-index: 100;
   overflow: hidden;
   background: #f5f1eb;
@@ -44,17 +46,18 @@ section[id] { scroll-margin-top: 5rem; }
   background: #201b17;
   z-index: 0;
   isolation: isolate;
-  display: grid;
-  place-items: center;
   transition: opacity .45s ease;
 }
 .intro-video {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   min-width: 0;
   min-height: 0;
-  object-fit: contain;
+  /* V2: fill every viewport edge without distorting the source video. */
+  object-fit: cover;
   object-position: center;
 }
 .intro-video-fading { opacity: 0; pointer-events: none; }
@@ -140,8 +143,9 @@ section[id] { scroll-margin-top: 5rem; }
   white-space: nowrap;
   padding: .75rem 1.15rem;
   border: 1px solid #c5b8a8;
-  background: #f5f1eb;
-  color: #44372e;
+  background: #505b35;
+  color: #fffdf6;
+  border-color: #505b35;
   font-size: .67rem;
   font-weight: 500;
   letter-spacing: .23em;
@@ -170,7 +174,7 @@ section[id] { scroll-margin-top: 5rem; }
   background-repeat: no-repeat;
   pointer-events: none;
 }
-.invitation-backdrop::after { content: ""; position: absolute; inset: 0; background: rgba(240, 231, 217, .24); }
+.invitation-backdrop::after { content: ""; position: absolute; inset: 0; background: rgba(237, 237, 220, .18); }
 .invitation-content { position: relative; z-index: 1; animation: invitation-arrive .85s cubic-bezier(.22, .61, .36, 1) backwards; }
 @keyframes invitation-arrive { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
 .catholic-hero, .story-bloom, .rsvp-wash, .countdown-wash, .footer-wash, #top .bg-paper { background: transparent; }
@@ -180,22 +184,29 @@ section[id] { scroll-margin-top: 5rem; }
 .kicker { letter-spacing: .24em; font-size: .67rem; font-weight: 500; text-transform: uppercase; }
 .display-serif { font-family: var(--font-cormorant), Georgia, serif; font-weight: 500; }
 .eyebrow-rule::before, .eyebrow-rule::after { content: ""; width: clamp(25px, 7vw, 72px); height: 1px; background: #c5b8a8; }
-#top main > section:not(#home) { border-top: 1px solid rgba(112, 92, 72, .21); }
+#top main > section:not(#home) { border-top: 1px solid rgba(80, 91, 53, .28); }
 #top #invitation { padding-block: clamp(5rem, 9vw, 9rem) clamp(3.75rem, 7vw, 7rem); }
 #top #details { padding-block: clamp(3.75rem, 7vw, 6rem); }
 #top #programme { padding-block: clamp(5rem, 9vw, 8rem); }
 #top #rsvp { padding-block: clamp(4rem, 8vw, 7rem); }
-.detail-links { border-top: 1px solid #c5b8a8; }
-.detail-link { display: flex; align-items: center; gap: 1.1rem; min-height: 84px; padding: .95rem .35rem; border-bottom: 1px solid #c5b8a8; text-align: left; transition: background-color .2s; }
-.detail-link:hover, .detail-link:focus-visible { background: #f5f1eb; }
+.detail-links { border-top: 1px solid #b2b79b; }
+.detail-link { display: flex; align-items: center; gap: 1.1rem; min-height: 84px; padding: .95rem .35rem; border-bottom: 1px solid #b2b79b; text-align: left; transition: background-color .2s; }
+.detail-link:hover, .detail-link:focus-visible { background: #e5e8d9; }
 .programme-entry:not(:last-child)::after { content: ""; display: block; width: 1px; height: 1.1rem; margin: 1rem auto 0; background: #c5b8a8; }
+/* V2: the same lace artwork used on the envelope becomes a decorative photo mount. */
 .wedding-photo-wrap { isolation: isolate; }
-.wedding-photo-card { position: relative; background: #f5f1eb; border: 1px solid #c5b8a8; padding: 12px 12px 0; transform: rotate(-1.5deg); }
+.wedding-photo-wrap::before {
+  content: ""; position: absolute; inset: 0 2%; z-index: -1;
+  background: #f5f1eb url("/images/image1.jpg") center / cover no-repeat;
+  border: 1px solid #b2b79b;
+  transform: rotate(2deg);
+}
+.wedding-photo-card { position: relative; background: #f5f1eb; border: 1px solid #b2b79b; padding: 12px 12px 0; transform: rotate(-1.5deg); }
 .wedding-photo-image { border-radius: 0; }
-.wedding-photo-note { font-family: var(--font-cormorant), Georgia, serif; font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-style: italic; letter-spacing: .025em; color: #63554a; line-height: 1; }
+.wedding-photo-note { font-family: var(--font-cormorant), Georgia, serif; font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-style: italic; letter-spacing: .025em; color: #505b35; line-height: 1; }
 .gold-foil-line { background: #c5b8a8; }
 .gilded-button { position: relative; }
-.scroll-cue { animation: scroll-cue 3.6s ease-in-out infinite; }
+.scroll-cue { transform: rotate(90deg); animation: scroll-cue 3.6s ease-in-out infinite; }
 @keyframes scroll-cue { 0%, 100% { transform: rotate(90deg) translateX(0); opacity: .7; } 50% { transform: rotate(90deg) translateX(4px); opacity: 1; } }
 
 /* Existing form/calendar classes, without glow or glass effects. */
@@ -206,27 +217,53 @@ section[id] { scroll-margin-top: 5rem; }
   min-height: 3.25rem;
   padding: .85rem 1rem;
   border-radius: 2px;
-  border: 1px solid #c5b8a8;
+  border: 1px solid #b2b79b;
   background: #faf7f2;
-  color: #3f342c;
+  color: #33382b;
   font-size: 1rem; /* avoids iOS input zoom */
   transition: border-color .2s, background-color .2s;
 }
 .input-field::placeholder { color: #77695e; }
-.input-field:hover, .input-field:focus { border-color: #705c48; }
-.input-field:focus { outline: 2px solid #998571; outline-offset: 1px; background: #fffdf8; }
+.input-field:hover, .input-field:focus { border-color: #505b35; }
+.input-field:focus { outline: 2px solid #858b60; outline-offset: 1px; background: #fffdf8; }
 .input-field[aria-invalid="true"] { border-color: #705c48; }
-/* Music lives in the existing header instead of covering form controls. */
-.invitation-header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem .75rem; padding: .25rem 1rem .65rem; }
-.invitation-nav { order: 3; width: 100%; justify-content: space-between; }
-.music-toggle { margin-left: auto; }
-#top #home { min-height: calc(100svh - 5rem); }
+/* V2: an uncluttered olive-and-ivory header; no background audio control. */
+.invitation-header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .45rem 1.25rem; padding: .6rem 1rem .75rem; }
+.invitation-nav { width: 100%; justify-content: space-between; }
+#top #home { min-height: calc(100svh - 5.5rem); padding-block: clamp(1.5rem, 4vh, 3rem); }
 section[id] { scroll-margin-top: 6rem; }
+
+/* A single printed-stationery frame, rather than a generic card grid.
+   Keep the supplied pearl artwork as the full-page background and make its
+   pearl edging visible on wide displays, where cover otherwise crops it. */
+.hero-stationery {
+  position: relative;
+  width: min(100%, 31rem);
+  padding: clamp(3.25rem, 8vh, 5.5rem) clamp(1rem, 5vw, 2.75rem);
+  border: 1px solid rgba(80,91,53,.52);
+  outline: 1px solid rgba(80,91,53,.24);
+  outline-offset: -7px;
+}
+.hero-stationery h1 { font-size: clamp(3.8rem, 16vw, 7.25rem); }
+.hero-crest { display: flex; align-items: center; justify-content: center; gap: .65rem; color: #858b60; }
+.hero-sprig { display: block; width: 2.5rem; height: 3.8rem; }
+.hero-sprig-left { transform: rotate(-63deg); }
+.hero-sprig-right { transform: scaleX(-1) rotate(-63deg); }
+.hero-date { display: flex; flex-direction: column; align-items: center; gap: .8rem; }
+.hero-date::before { content: ""; display: block; width: 3.6rem; height: 1px; background: #858b60; }
+.hero-scroll { position: relative; }
+#top .blessing-wash { background: rgba(229,232,217,.62); border-color: #b2b79b; }
+#top .countdown-wash { background: rgba(229,232,217,.38); }
+#top .footer-wash { background: rgba(229,232,217,.55); }
 @media (min-width: 768px) {
-  .invitation-header-inner { flex-wrap: nowrap; min-height: 3.5rem; padding: .25rem 1.25rem; gap: 1.5rem; }
-  .invitation-nav { order: 0; width: auto; margin-left: auto; justify-content: flex-end; }
-  .music-toggle { margin-left: 0; }
+  .invitation-header-inner { flex-wrap: nowrap; justify-content: space-between; min-height: 3.5rem; padding: .25rem 1.25rem; gap: 1.5rem; }
+  .invitation-nav { width: auto; margin-left: auto; justify-content: flex-end; }
   #top #home { min-height: calc(100svh - 3.5rem); }
+  .hero-stationery {
+    background: #f5f1eb url("/images/image2.jpg") center / cover no-repeat;
+    width: min(100%, 31rem);
+    padding-inline: 2.5rem;
+  }
 }
 
 /* UPDATED: light SVG feathers, only in the invitation; independently falling + swaying. */

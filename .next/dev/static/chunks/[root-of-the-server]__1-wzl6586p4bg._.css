@@ -1125,26 +1125,26 @@
   }
 
   .border-gold {
-    border-color: #998571;
+    border-color: #9b896d;
   }
 
   .border-gold\/20 {
-    border-color: #99857133;
-    border-color: lab(56.9809% 5.46405 13.7711 / .2);
+    border-color: #9b896d33;
+    border-color: lab(58.1824% 3.74514 17.6935 / .2);
   }
 
   .border-gold\/30 {
-    border-color: #9985714d;
-    border-color: lab(56.9809% 5.46405 13.7711 / .3);
+    border-color: #9b896d4d;
+    border-color: lab(58.1824% 3.74514 17.6935 / .3);
   }
 
   .border-gold\/40 {
-    border-color: #99857166;
-    border-color: lab(56.9809% 5.46405 13.7711 / .4);
+    border-color: #9b896d66;
+    border-color: lab(58.1824% 3.74514 17.6935 / .4);
   }
 
   .border-line {
-    border-color: #c5b8a8;
+    border-color: #b2b79b;
   }
 
   .bg-gold-mist {
@@ -1161,7 +1161,7 @@
   }
 
   .bg-line {
-    background-color: #c5b8a8;
+    background-color: #b2b79b;
   }
 
   .bg-paper {
@@ -1169,21 +1169,21 @@
   }
 
   .bg-sage-dark {
-    background-color: #5d4e41;
+    background-color: #505b35;
   }
 
   .bg-sage-light {
-    background-color: #e7ddd1;
+    background-color: #e5e8d9;
   }
 
   .bg-sage-light\/50 {
-    background-color: #e7ddd180;
-    background-color: lab(88.6759% 2.03148 7.19435 / .5);
+    background-color: #e5e8d980;
+    background-color: lab(91.455% -2.99147 6.95462 / .5);
   }
 
   .bg-sage\/70 {
-    background-color: #958779b3;
-    background-color: lab(57.2841% 3.67418 9.57534 / .7);
+    background-color: #858b60b3;
+    background-color: lab(56.5222% -7.79155 22.2955 / .7);
   }
 
   .bg-transparent {
@@ -1206,13 +1206,13 @@
   }
 
   .to-gold\/55 {
-    --tw-gradient-to: #9985718c;
+    --tw-gradient-to: #9b896d8c;
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
   @supports (color: lab(0% 0 0)) {
     .to-gold\/55 {
-      --tw-gradient-to: lab(56.9809% 5.46405 13.7711 / .55);
+      --tw-gradient-to: lab(58.1824% 3.74514 17.6935 / .55);
     }
   }
 
@@ -1545,27 +1545,27 @@
   }
 
   .text-charcoal {
-    color: #3f342c;
+    color: #33382b;
   }
 
   .text-gold {
-    color: #998571;
+    color: #9b896d;
   }
 
   .text-gold-deep {
-    color: #705c48;
+    color: #756448;
   }
 
   .text-muted {
-    color: #63554a;
+    color: #55584a;
   }
 
   .text-sage-dark {
-    color: #5d4e41;
+    color: #505b35;
   }
 
   .text-sage-deep {
-    color: #44372e;
+    color: #354125;
   }
 
   .text-white {
@@ -1643,7 +1643,7 @@
   }
 
   .focus-within\:ring-sage-dark:focus-within {
-    --tw-ring-color: #5d4e41;
+    --tw-ring-color: #505b35;
   }
 
   .focus-within\:ring-offset-2:focus-within {
@@ -1653,25 +1653,25 @@
 
   @media (hover: hover) {
     .hover\:border-gold\/60:hover {
-      border-color: #99857199;
-      border-color: lab(56.9809% 5.46405 13.7711 / .6);
+      border-color: #9b896d99;
+      border-color: lab(58.1824% 3.74514 17.6935 / .6);
     }
 
     .hover\:bg-sage-deep:hover {
-      background-color: #44372e;
+      background-color: #354125;
     }
 
     .hover\:bg-sage-light:hover {
-      background-color: #e7ddd1;
+      background-color: #e5e8d9;
     }
 
     .hover\:bg-sage-light\/40:hover {
-      background-color: #e7ddd166;
-      background-color: lab(88.6759% 2.03154 7.19434 / .4);
+      background-color: #e5e8d966;
+      background-color: lab(91.455% -2.99147 6.95462 / .4);
     }
 
     .hover\:text-sage-dark:hover {
-      color: #5d4e41;
+      color: #505b35;
     }
 
     .hover\:underline:hover {
@@ -1858,8 +1858,8 @@
 }
 
 ::selection {
-  color: #44372e;
-  background: #ddd0c0;
+  color: #354125;
+  background: #dce0cb;
 }
 
 body {
@@ -1878,7 +1878,7 @@ button, a, input, select, textarea {
 
 :focus-visible {
   outline-offset: 4px;
-  outline: 2px solid #705c48;
+  outline: 2px solid #505b35;
 }
 
 #home:focus {
@@ -1888,6 +1888,8 @@ button, a, input, select, textarea {
 .intro-shell {
   z-index: 100;
   background: #f5f1eb;
+  width: 100%;
+  height: 100dvh;
   position: fixed;
   inset: 0;
   overflow: hidden;
@@ -1897,21 +1899,21 @@ button, a, input, select, textarea {
   z-index: 0;
   isolation: isolate;
   background: #201b17;
-  place-items: center;
   transition: opacity .45s;
-  display: grid;
   position: absolute;
   inset: 0;
 }
 
 .intro-video {
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
   width: 100%;
   min-width: 0;
   height: 100%;
   min-height: 0;
   display: block;
+  position: absolute;
+  inset: 0;
 }
 
 .intro-video-fading {
@@ -2031,11 +2033,11 @@ button, a, input, select, textarea {
   bottom: max(3.5%, env(safe-area-inset-bottom));
   z-index: 3;
   white-space: nowrap;
-  color: #44372e;
+  color: #fffdf6;
   letter-spacing: .23em;
   text-transform: uppercase;
-  background: #f5f1eb;
-  border: 1px solid #c5b8a8;
+  background: #505b35;
+  border: 1px solid #505b35;
   padding: .75rem 1.15rem;
   font-size: .67rem;
   font-weight: 500;
@@ -2099,7 +2101,7 @@ button, a, input, select, textarea {
 
 .invitation-backdrop:after {
   content: "";
-  background: #f0e7d93d;
+  background: #ededdc2e;
   position: absolute;
   inset: 0;
 }
@@ -2146,7 +2148,7 @@ button, a, input, select, textarea {
 }
 
 #top main > section:not(#home) {
-  border-top: 1px solid #705c4836;
+  border-top: 1px solid #505b3547;
 }
 
 #top #invitation {
@@ -2166,12 +2168,12 @@ button, a, input, select, textarea {
 }
 
 .detail-links {
-  border-top: 1px solid #c5b8a8;
+  border-top: 1px solid #b2b79b;
 }
 
 .detail-link {
   text-align: left;
-  border-bottom: 1px solid #c5b8a8;
+  border-bottom: 1px solid #b2b79b;
   align-items: center;
   gap: 1.1rem;
   min-height: 84px;
@@ -2181,7 +2183,7 @@ button, a, input, select, textarea {
 }
 
 .detail-link:hover, .detail-link:focus-visible {
-  background: #f5f1eb;
+  background: #e5e8d9;
 }
 
 .programme-entry:not(:last-child):after {
@@ -2197,9 +2199,19 @@ button, a, input, select, textarea {
   isolation: isolate;
 }
 
+.wedding-photo-wrap:before {
+  content: "";
+  z-index: -1;
+  background: #f5f1eb url("/images/image1.jpg") center / cover no-repeat;
+  border: 1px solid #b2b79b;
+  position: absolute;
+  inset: 0 2%;
+  transform: rotate(2deg);
+}
+
 .wedding-photo-card {
   background: #f5f1eb;
-  border: 1px solid #c5b8a8;
+  border: 1px solid #b2b79b;
   padding: 12px 12px 0;
   position: relative;
   transform: rotate(-1.5deg);
@@ -2212,7 +2224,7 @@ button, a, input, select, textarea {
 .wedding-photo-note {
   font-family: var(--font-cormorant), Georgia, serif;
   letter-spacing: .025em;
-  color: #63554a;
+  color: #505b35;
   font-size: clamp(1.25rem, 2.4vw, 1.6rem);
   font-style: italic;
   line-height: 1;
@@ -2228,6 +2240,7 @@ button, a, input, select, textarea {
 
 .scroll-cue {
   animation: 3.6s ease-in-out infinite scroll-cue;
+  transform: rotate(90deg);
 }
 
 @keyframes scroll-cue {
@@ -2253,9 +2266,9 @@ button, a, input, select, textarea {
 }
 
 .input-field {
-  color: #3f342c;
+  color: #33382b;
   background: #faf7f2;
-  border: 1px solid #c5b8a8;
+  border: 1px solid #b2b79b;
   border-radius: 2px;
   width: 100%;
   min-height: 3.25rem;
@@ -2269,13 +2282,13 @@ button, a, input, select, textarea {
 }
 
 .input-field:hover, .input-field:focus {
-  border-color: #705c48;
+  border-color: #505b35;
 }
 
 .input-field:focus {
   outline-offset: 1px;
   background: #fffdf8;
-  outline: 2px solid #998571;
+  outline: 2px solid #858b60;
 }
 
 .input-field[aria-invalid="true"] {
@@ -2284,52 +2297,117 @@ button, a, input, select, textarea {
 
 .invitation-header-inner {
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  gap: .2rem .75rem;
-  padding: .25rem 1rem .65rem;
+  gap: .45rem 1.25rem;
+  padding: .6rem 1rem .75rem;
   display: flex;
 }
 
 .invitation-nav {
-  order: 3;
   justify-content: space-between;
   width: 100%;
 }
 
-.music-toggle {
-  margin-left: auto;
-}
-
 #top #home {
-  min-height: calc(100svh - 5rem);
+  min-height: calc(100svh - 5.5rem);
+  padding-block: clamp(1.5rem, 4vh, 3rem);
 }
 
 section[id] {
   scroll-margin-top: 6rem;
 }
 
+.hero-stationery {
+  outline-offset: -7px;
+  border: 1px solid #505b3585;
+  outline: 1px solid #505b353d;
+  width: min(100%, 31rem);
+  padding: clamp(3.25rem, 8vh, 5.5rem) clamp(1rem, 5vw, 2.75rem);
+  position: relative;
+}
+
+.hero-stationery h1 {
+  font-size: clamp(3.8rem, 16vw, 7.25rem);
+}
+
+.hero-crest {
+  color: #858b60;
+  justify-content: center;
+  align-items: center;
+  gap: .65rem;
+  display: flex;
+}
+
+.hero-sprig {
+  width: 2.5rem;
+  height: 3.8rem;
+  display: block;
+}
+
+.hero-sprig-left {
+  transform: rotate(-63deg);
+}
+
+.hero-sprig-right {
+  transform: scaleX(-1) rotate(-63deg);
+}
+
+.hero-date {
+  flex-direction: column;
+  align-items: center;
+  gap: .8rem;
+  display: flex;
+}
+
+.hero-date:before {
+  content: "";
+  background: #858b60;
+  width: 3.6rem;
+  height: 1px;
+  display: block;
+}
+
+.hero-scroll {
+  position: relative;
+}
+
+#top .blessing-wash {
+  background: #e5e8d99e;
+  border-color: #b2b79b;
+}
+
+#top .countdown-wash {
+  background: #e5e8d961;
+}
+
+#top .footer-wash {
+  background: #e5e8d98c;
+}
+
 @media (min-width: 768px) {
   .invitation-header-inner {
     flex-wrap: nowrap;
+    justify-content: space-between;
     gap: 1.5rem;
     min-height: 3.5rem;
     padding: .25rem 1.25rem;
   }
 
   .invitation-nav {
-    order: 0;
     justify-content: flex-end;
     width: auto;
     margin-left: auto;
   }
 
-  .music-toggle {
-    margin-left: 0;
-  }
-
   #top #home {
     min-height: calc(100svh - 3.5rem);
+  }
+
+  .hero-stationery {
+    background: #f5f1eb url("/images/image2.jpg") center / cover no-repeat;
+    width: min(100%, 31rem);
+    padding-inline: 2.5rem;
   }
 }
 

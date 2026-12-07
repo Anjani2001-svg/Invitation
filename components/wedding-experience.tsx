@@ -3,11 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useReducedMotion } from "framer-motion";
-import { ArrowRight, ArrowUpRight, CalendarDays, Church, Heart, MapPin, Navigation, Pause, Phone, Play } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarDays, Church, Heart, MapPin, Navigation, Phone, Play } from "lucide-react";
 import { wedding, coupleNames } from "@/config/wedding";
 import { Countdown } from "@/components/countdown";
 import { EventCard } from "@/components/event-card";
-import { DividerOrnament, SacredSeal, TinyCross } from "@/components/ornaments";
+import { BotanicalSprig, DividerOrnament, SacredSeal, TinyCross } from "@/components/ornaments";
 import { Reveal } from "@/components/reveal";
 import { RsvpForm } from "@/components/rsvp-form";
 import { SectionTitle } from "@/components/section-title";
@@ -20,11 +20,9 @@ const INTRO_VIDEO = "/videos/intro.mp4";
 const INTRO_POSTER = "/church-entrance-poster.jpg";
 type IntroPhase = "envelope" | "opening" | "video" | "fading" | "invitation";
 
-const MUSIC_PREF = "wedding-music-preference";
 const NAV = [["#home", "Home"], ["#details", "Details"], ["#rsvp", "RSVP"], ["#location", "Location"]] as const;
 
 export function WeddingExperience() {
-  const audioRef = useRef<HTMLAudioElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const skipRef = useRef<HTMLButtonElement>(null);
   const homeRef = useRef<HTMLElement>(null);
@@ -37,9 +35,6 @@ export function WeddingExperience() {
   const opened = phase === "invitation";
   const opening = phase === "opening";
   const [guest, setGuest] = useState("");
-  const [musicPreferred, setMusicPreferred] = useState(true);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [audioFailed, setAudioFailed] = useState(false);
   const [usZone, setUsZone] = useState<UsTimeZone>("America/New_York");
   const [venue, setVenue] = useState<"ceremony" | "reception">("ceremony");
   const isMass = venue === "ceremony";
@@ -49,8 +44,6 @@ export function WeddingExperience() {
     // Personalised greeting: share the link as ?guest=Mr.%20and%20Mrs.%20Silva
     const q = new URLSearchParams(window.location.search);
     setGuest((q.get("guest") ?? q.get("to") ?? "").slice(0, 80));
-    try { if (window.localStorage.getItem(MUSIC_PREF) === "paused") setMusicPreferred(false); } catch { /* no storage */ }
-    if (audioRef.current) audioRef.current.volume = 0.4;
   }, []);
 
   useEffect(() => {
@@ -84,16 +77,6 @@ export function WeddingExperience() {
     }
   }, [phase]);
 
-  function persistMusic(on: boolean) {
-    setMusicPreferred(on);
-    try { window.localStorage.setItem(MUSIC_PREF, on ? "playing" : "paused"); } catch { /* no storage */ }
-  }
-  function playMusic(save = false) {
-    const a = audioRef.current;
-    if (!a) return;
-    a.volume = 0.4;
-    void a.play().then(() => { setIsPlaying(true); setAudioFailed(false); if (save) persistMusic(true); }).catch(() => { setIsPlaying(false); setAudioFailed(true); });
-  }
   function changePhase(next: IntroPhase) {
     phaseRef.current = next;
     setPhase(next);
@@ -159,24 +142,14 @@ export function WeddingExperience() {
     if (phaseRef.current !== "video") return;
     changePhase("fading");
     videoRef.current?.pause();
-    // Do not compete with the intro soundtrack. If autoplay is blocked
-    // after a natural video end, the existing music toggle permits a retry.
-    if (musicPreferred) playMusic();
+    // No separate background soundtrack: only the intro video can play audio.
     afterTransition(() => changePhase("invitation"), reduced ? 0 : 450);
-  }
-
-  function toggleMusic() {
-    const a = audioRef.current;
-    if (!a) return;
-    if (!a.paused) { a.pause(); setIsPlaying(false); persistMusic(false); } else playMusic(true);
   }
 
   const btn = "gilded-button inline-flex min-h-12 items-center justify-center gap-2 rounded-sm bg-sage-dark px-7 text-[11px] font-semibold uppercase tracking-[.14em] text-white transition-colors hover:bg-sage-deep";
 
   return (
     <>
-      <audio ref={audioRef} src="/music.mp3" preload="metadata" loop onPlay={() => setIsPlaying(true)} onPause={() => setIsPlaying(false)} aria-hidden="true" />
-
       {/* UPDATED: preloaded video and closed envelope, isolated from the invitation. */}
       {!opened ? (
         <div className="intro-shell" role="dialog" aria-modal="true"
@@ -227,26 +200,24 @@ export function WeddingExperience() {
             <nav aria-label="Wedding sections" className="invitation-nav flex flex-wrap items-center justify-end gap-x-3 gap-y-1 sm:gap-8">
               {NAV.map(([href, label]) => <a key={href} href={href} className="text-[10px] font-semibold uppercase tracking-[.14em] text-muted hover:text-sage-dark sm:text-[11px]">{label}</a>)}
             </nav>
-            <button type="button" onClick={toggleMusic} aria-label={isPlaying ? "Pause background music" : "Play background music"} aria-pressed={isPlaying}
-              title={audioFailed ? "Tap to try playing music again" : undefined}
-              className="music-toggle inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-sm border border-line bg-ivory px-3 text-sage-dark hover:bg-sage-light">
-              {isPlaying ? <Pause className="h-4 w-4 fill-current" aria-hidden="true" /> : <Play className="h-4 w-4 fill-current" aria-hidden="true" />}
-              <span className="text-[10px] font-medium uppercase tracking-[.13em]">{isPlaying ? "Music on" : "Music off"}</span>
-            </button>
           </div>
         </header>
 
         <main>
           <section id="home" ref={homeRef} tabIndex={-1} className="catholic-hero relative isolate flex min-h-[calc(100svh-3.5rem)] flex-col items-center justify-center overflow-hidden px-5 py-16 text-center">
-            <Reveal className="relative">
-              <TinyCross className="mx-auto h-7 w-7 text-gold" />
+            <Reveal className="hero-stationery relative">
+              <div className="hero-crest" aria-hidden="true">
+                <BotanicalSprig className="hero-sprig hero-sprig-left" />
+                <TinyCross className="h-7 w-7 text-sage-dark" />
+                <BotanicalSprig className="hero-sprig hero-sprig-right" />
+              </div>
               <p className="kicker mt-4 text-gold-deep">The Wedding of</p>
-              <h1 className="display-serif mt-6 text-[clamp(3.8rem,15vw,8rem)] leading-[.85] tracking-[-.05em] text-charcoal">
+              <h1 className="display-serif mt-6 text-[clamp(3.8rem,15vw,8rem)] leading-[.85] tracking-[-.05em] text-sage-deep">
                 {wedding.bride}<span className="my-2 block text-[.5em] italic text-gold-deep">and</span>{wedding.groom}
               </h1>
-              <p className="mt-8 text-[11px] font-semibold uppercase tracking-[.22em] text-sage-dark">{wedding.date.display}</p>
-              <a href="#invitation" className="mt-12 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark">
-                Scroll down <ArrowRight className="scroll-cue h-4 w-4 rotate-90 text-gold" aria-hidden="true" />
+              <p className="hero-date mt-8 text-[11px] font-semibold uppercase tracking-[.22em] text-sage-dark">{wedding.date.display}</p>
+              <a href="#invitation" className="hero-scroll mt-10 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark">
+                Scroll down <ArrowRight className="scroll-cue h-4 w-4 text-gold" aria-hidden="true" />
               </a>
             </Reveal>
           </section>
@@ -275,7 +246,7 @@ export function WeddingExperience() {
                 <p className="display-serif mt-3 text-[clamp(1.5rem,4vw,2.1rem)] italic leading-snug text-sage-dark">“What God has joined together, let no one separate.”</p>
                 <p className="kicker mt-4 text-gold-deep">Matthew 19:6</p>
               </div>
-              <a href="#details" className="mt-10 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark">Explore <ArrowRight className="scroll-cue h-4 w-4 rotate-90 text-gold" aria-hidden="true" /></a>
+              <a href="#details" className="mt-10 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark">Explore <ArrowRight className="scroll-cue h-4 w-4 text-gold" aria-hidden="true" /></a>
             </Reveal>
           </section>
 

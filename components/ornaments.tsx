@@ -8,18 +8,18 @@ export function TinyCross({ className = "" }: { className?: string }) {
   );
 }
 
-/** Catholic wedding emblem: a taupe cross, joined rings and olive leaves. */
+/** Catholic wedding emblem: a champagne cross, joined rings and olive leaves. */
 export function SacredSeal({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 152 152" fill="none" aria-hidden="true" className={className}>
-      <circle cx="76" cy="76" r="66" stroke="#998571" strokeWidth="1" opacity=".68" />
-      <circle cx="76" cy="76" r="60" stroke="#998571" strokeWidth=".6" opacity=".32" strokeDasharray="1.5 5.5" />
-      <path d="M76 31v47M60 47h32" stroke="#705c48" strokeWidth="2.7" strokeLinecap="round" />
-      <path d="M76 24v3M76 82v3M53 47h3M96 47h3" stroke="#998571" strokeWidth="1" strokeLinecap="round" />
-      <circle cx="67" cy="100" r="13" stroke="#998571" strokeWidth="2.2" />
-      <circle cx="85" cy="100" r="13" stroke="#705c48" strokeWidth="2.2" />
-      <path d="M45 111C31 98 27 77 39 57M107 111c14-13 18-34 6-54" stroke="#958779" strokeWidth="1.5" strokeLinecap="round" />
-      <g fill="#e7ddd1" stroke="#958779" strokeWidth="1">
+      <circle cx="76" cy="76" r="66" stroke="#9b896d" strokeWidth="1" opacity=".68" />
+      <circle cx="76" cy="76" r="60" stroke="#9b896d" strokeWidth=".6" opacity=".32" strokeDasharray="1.5 5.5" />
+      <path d="M76 31v47M60 47h32" stroke="#756448" strokeWidth="2.7" strokeLinecap="round" />
+      <path d="M76 24v3M76 82v3M53 47h3M96 47h3" stroke="#9b896d" strokeWidth="1" strokeLinecap="round" />
+      <circle cx="67" cy="100" r="13" stroke="#9b896d" strokeWidth="2.2" />
+      <circle cx="85" cy="100" r="13" stroke="#756448" strokeWidth="2.2" />
+      <path d="M45 111C31 98 27 77 39 57M107 111c14-13 18-34 6-54" stroke="#858b60" strokeWidth="1.5" strokeLinecap="round" />
+      <g fill="#e5e8d9" stroke="#858b60" strokeWidth="1">
         <path d="M40 66c-12-1-15-9-14-15 9 0 14 6 14 15Z" />
         <path d="M36 82c-12 0-15-7-15-14 9-1 14 5 15 14Z" />
         <path d="M42 98c-11 2-16-4-18-11 9-3 16 2 18 11Z" />
@@ -27,8 +27,8 @@ export function SacredSeal({ className = "" }: { className?: string }) {
         <path d="M116 82c12 0 15-7 15-14-9-1-14 5-15 14Z" />
         <path d="M110 98c11 2 16-4 18-11-9-3-16 2-18 11Z" />
       </g>
-      <path d="M51 119q25 15 50 0" stroke="#998571" strokeWidth=".8" opacity=".85" />
-      <circle cx="76" cy="124" r="2" fill="#998571" />
+      <path d="M51 119q25 15 50 0" stroke="#9b896d" strokeWidth=".8" opacity=".85" />
+      <circle cx="76" cy="124" r="2" fill="#9b896d" />
     </svg>
   );
 }
