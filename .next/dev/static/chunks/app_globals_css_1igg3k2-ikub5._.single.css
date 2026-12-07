@@ -604,10 +604,6 @@
     min-height: calc(var(--spacing) * 10);
   }
 
-  .min-h-11 {
-    min-height: calc(var(--spacing) * 11);
-  }
-
   .min-h-12 {
     min-height: calc(var(--spacing) * 12);
   }
@@ -746,10 +742,6 @@
 
   .shrink-0 {
     flex-shrink: 0;
-  }
-
-  .rotate-90 {
-    rotate: 90deg;
   }
 
   .transform {
@@ -978,10 +970,6 @@
     .to-gold\/55 {
       --tw-gradient-to: lab(58.1824% 3.74514 17.6935 / .55);
     }
-  }
-
-  .fill-current {
-    fill: currentColor;
   }
 
   .object-cover {

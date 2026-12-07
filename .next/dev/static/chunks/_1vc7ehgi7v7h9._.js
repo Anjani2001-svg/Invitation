@@ -762,7 +762,7 @@ function SacredSeal({ className = "" }) {
                 cx: "76",
                 cy: "76",
                 r: "66",
-                stroke: "#998571",
+                stroke: "#9b896d",
                 strokeWidth: "1",
                 opacity: ".68"
             }, void 0, false, {
@@ -774,7 +774,7 @@ function SacredSeal({ className = "" }) {
                 cx: "76",
                 cy: "76",
                 r: "60",
-                stroke: "#998571",
+                stroke: "#9b896d",
                 strokeWidth: ".6",
                 opacity: ".32",
                 strokeDasharray: "1.5 5.5"
@@ -785,7 +785,7 @@ function SacredSeal({ className = "" }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                 d: "M76 31v47M60 47h32",
-                stroke: "#705c48",
+                stroke: "#756448",
                 strokeWidth: "2.7",
                 strokeLinecap: "round"
             }, void 0, false, {
@@ -795,7 +795,7 @@ function SacredSeal({ className = "" }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                 d: "M76 24v3M76 82v3M53 47h3M96 47h3",
-                stroke: "#998571",
+                stroke: "#9b896d",
                 strokeWidth: "1",
                 strokeLinecap: "round"
             }, void 0, false, {
@@ -807,7 +807,7 @@ function SacredSeal({ className = "" }) {
                 cx: "67",
                 cy: "100",
                 r: "13",
-                stroke: "#998571",
+                stroke: "#9b896d",
                 strokeWidth: "2.2"
             }, void 0, false, {
                 fileName: "[project]/components/ornaments.tsx",
@@ -818,7 +818,7 @@ function SacredSeal({ className = "" }) {
                 cx: "85",
                 cy: "100",
                 r: "13",
-                stroke: "#705c48",
+                stroke: "#756448",
                 strokeWidth: "2.2"
             }, void 0, false, {
                 fileName: "[project]/components/ornaments.tsx",
@@ -827,7 +827,7 @@ function SacredSeal({ className = "" }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                 d: "M45 111C31 98 27 77 39 57M107 111c14-13 18-34 6-54",
-                stroke: "#958779",
+                stroke: "#858b60",
                 strokeWidth: "1.5",
                 strokeLinecap: "round"
             }, void 0, false, {
@@ -836,8 +836,8 @@ function SacredSeal({ className = "" }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
-                fill: "#e7ddd1",
-                stroke: "#958779",
+                fill: "#e5e8d9",
+                stroke: "#858b60",
                 strokeWidth: "1",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
@@ -890,7 +890,7 @@ function SacredSeal({ className = "" }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                 d: "M51 119q25 15 50 0",
-                stroke: "#998571",
+                stroke: "#9b896d",
                 strokeWidth: ".8",
                 opacity: ".85"
             }, void 0, false, {
@@ -902,7 +902,7 @@ function SacredSeal({ className = "" }) {
                 cx: "76",
                 cy: "124",
                 r: "2",
-                fill: "#998571"
+                fill: "#9b896d"
             }, void 0, false, {
                 fileName: "[project]/components/ornaments.tsx",
                 lineNumber: 31,
@@ -2379,7 +2379,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$heart$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Heart$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/heart.js [app-client] (ecmascript) <export default as Heart>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/map-pin.js [app-client] (ecmascript) <export default as MapPin>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Navigation$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/navigation.js [app-client] (ecmascript) <export default as Navigation>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/pause.js [app-client] (ecmascript) <export default as Pause>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/phone.js [app-client] (ecmascript) <export default as Phone>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/play.js [app-client] (ecmascript) <export default as Play>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/config/wedding.ts [app-client] (ecmascript)");
@@ -2410,7 +2409,6 @@ var _s = __turbopack_context__.k.signature();
 // UPDATED: one explicit sequence; the invitation is not mounted until the video fades.
 const INTRO_VIDEO = "/videos/intro.mp4";
 const INTRO_POSTER = "/church-entrance-poster.jpg";
-const MUSIC_PREF = "wedding-music-preference";
 const NAV = [
     [
         "#home",
@@ -2431,7 +2429,6 @@ const NAV = [
 ];
 function WeddingExperience() {
     _s();
-    const audioRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const videoRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const skipRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const homeRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
@@ -2444,9 +2441,6 @@ function WeddingExperience() {
     const opened = phase === "invitation";
     const opening = phase === "opening";
     const [guest, setGuest] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [musicPreferred, setMusicPreferred] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(true);
-    const [isPlaying, setIsPlaying] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [audioFailed, setAudioFailed] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const [usZone, setUsZone] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("America/New_York");
     const [venue, setVenue] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("ceremony");
     const isMass = venue === "ceremony";
@@ -2456,10 +2450,6 @@ function WeddingExperience() {
             // Personalised greeting: share the link as ?guest=Mr.%20and%20Mrs.%20Silva
             const q = new URLSearchParams(window.location.search);
             setGuest((q.get("guest") ?? q.get("to") ?? "").slice(0, 80));
-            try {
-                if (window.localStorage.getItem(MUSIC_PREF) === "paused") setMusicPreferred(false);
-            } catch  {}
-            if (audioRef.current) audioRef.current.volume = 0.4;
         }
     }["WeddingExperience.useEffect"], []);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
@@ -2513,25 +2503,6 @@ function WeddingExperience() {
     }["WeddingExperience.useEffect"], [
         phase
     ]);
-    function persistMusic(on) {
-        setMusicPreferred(on);
-        try {
-            window.localStorage.setItem(MUSIC_PREF, on ? "playing" : "paused");
-        } catch  {}
-    }
-    function playMusic(save = false) {
-        const a = audioRef.current;
-        if (!a) return;
-        a.volume = 0.4;
-        void a.play().then(()=>{
-            setIsPlaying(true);
-            setAudioFailed(false);
-            if (save) persistMusic(true);
-        }).catch(()=>{
-            setIsPlaying(false);
-            setAudioFailed(true);
-        });
-    }
     function changePhase(next) {
         phaseRef.current = next;
         setPhase(next);
@@ -2593,36 +2564,12 @@ function WeddingExperience() {
         if (phaseRef.current !== "video") return;
         changePhase("fading");
         videoRef.current?.pause();
-        // Do not compete with the intro soundtrack. If autoplay is blocked
-        // after a natural video end, the existing music toggle permits a retry.
-        if (musicPreferred) playMusic();
+        // No separate background soundtrack: only the intro video can play audio.
         afterTransition(()=>changePhase("invitation"), reduced ? 0 : 450);
-    }
-    function toggleMusic() {
-        const a = audioRef.current;
-        if (!a) return;
-        if (!a.paused) {
-            a.pause();
-            setIsPlaying(false);
-            persistMusic(false);
-        } else playMusic(true);
     }
     const btn = "gilded-button inline-flex min-h-12 items-center justify-center gap-2 rounded-sm bg-sage-dark px-7 text-[11px] font-semibold uppercase tracking-[.14em] text-white transition-colors hover:bg-sage-deep";
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("audio", {
-                ref: audioRef,
-                src: "/music.mp3",
-                preload: "metadata",
-                loop: true,
-                onPlay: ()=>setIsPlaying(true),
-                onPause: ()=>setIsPlaying(false),
-                "aria-hidden": "true"
-            }, void 0, false, {
-                fileName: "[project]/components/wedding-experience.tsx",
-                lineNumber: 178,
-                columnNumber: 7
-            }, this),
             !opened ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "intro-shell",
                 role: "dialog",
@@ -2654,7 +2601,7 @@ function WeddingExperience() {
                                 onError: ()=>setVideoError(true)
                             }, void 0, false, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 187,
+                                lineNumber: 160,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2666,7 +2613,7 @@ function WeddingExperience() {
                                 children: "Skip"
                             }, void 0, false, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 193,
+                                lineNumber: 166,
                                 columnNumber: 13
                             }, this),
                             videoError ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2675,7 +2622,7 @@ function WeddingExperience() {
                                 children: "The video is unavailable. You can skip to the invitation."
                             }, void 0, false, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 195,
+                                lineNumber: 168,
                                 columnNumber: 15
                             }, this) : needsPlay ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                 type: "button",
@@ -2687,20 +2634,20 @@ function WeddingExperience() {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 198,
+                                        lineNumber: 171,
                                         columnNumber: 17
                                     }, this),
                                     " Play video"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 197,
+                                lineNumber: 170,
                                 columnNumber: 15
                             }, this) : null
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/wedding-experience.tsx",
-                        lineNumber: 184,
+                        lineNumber: 157,
                         columnNumber: 11
                     }, this),
                     phase === "envelope" || opening ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2717,7 +2664,7 @@ function WeddingExperience() {
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/components/wedding-experience.tsx",
-                                    lineNumber: 207,
+                                    lineNumber: 180,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2725,7 +2672,7 @@ function WeddingExperience() {
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/components/wedding-experience.tsx",
-                                    lineNumber: 208,
+                                    lineNumber: 181,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2733,24 +2680,24 @@ function WeddingExperience() {
                                     children: "Tap to open"
                                 }, void 0, false, {
                                     fileName: "[project]/components/wedding-experience.tsx",
-                                    lineNumber: 209,
+                                    lineNumber: 182,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/wedding-experience.tsx",
-                            lineNumber: 205,
+                            lineNumber: 178,
                             columnNumber: 15
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/wedding-experience.tsx",
-                        lineNumber: 204,
+                        lineNumber: 177,
                         columnNumber: 13
                     }, this) : null
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/wedding-experience.tsx",
-                lineNumber: 182,
+                lineNumber: 155,
                 columnNumber: 9
             }, this) : null,
             opened ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2762,12 +2709,12 @@ function WeddingExperience() {
                         "aria-hidden": "true"
                     }, void 0, false, {
                         fileName: "[project]/components/wedding-experience.tsx",
-                        lineNumber: 218,
+                        lineNumber: 191,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$invitation$2d$feathers$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["InvitationFeathers"], {}, void 0, false, {
                         fileName: "[project]/components/wedding-experience.tsx",
-                        lineNumber: 219,
+                        lineNumber: 192,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2789,7 +2736,7 @@ function WeddingExperience() {
                                                     children: "&"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 225,
+                                                    lineNumber: 198,
                                                     columnNumber: 33
                                                 }, this),
                                                 __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].groom[0],
@@ -2797,13 +2744,13 @@ function WeddingExperience() {
                                                     className: "h-4 w-4 text-gold"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 225,
+                                                    lineNumber: 198,
                                                     columnNumber: 94
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 224,
+                                            lineNumber: 197,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -2815,60 +2762,23 @@ function WeddingExperience() {
                                                     children: label
                                                 }, href, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 228,
+                                                    lineNumber: 201,
                                                     columnNumber: 43
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 227,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "button",
-                                            onClick: toggleMusic,
-                                            "aria-label": isPlaying ? "Pause background music" : "Play background music",
-                                            "aria-pressed": isPlaying,
-                                            title: audioFailed ? "Tap to try playing music again" : undefined,
-                                            className: "music-toggle inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-sm border border-line bg-ivory px-3 text-sage-dark hover:bg-sage-light",
-                                            children: [
-                                                isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
-                                                    className: "h-4 w-4 fill-current",
-                                                    "aria-hidden": "true"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 233,
-                                                    columnNumber: 28
-                                                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
-                                                    className: "h-4 w-4 fill-current",
-                                                    "aria-hidden": "true"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 233,
-                                                    columnNumber: 92
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "text-[10px] font-medium uppercase tracking-[.13em]",
-                                                    children: isPlaying ? "Music on" : "Music off"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 234,
-                                                    columnNumber: 15
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 230,
+                                            lineNumber: 200,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/wedding-experience.tsx",
-                                    lineNumber: 223,
+                                    lineNumber: 196,
                                     columnNumber: 11
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 222,
+                                lineNumber: 195,
                                 columnNumber: 9
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
@@ -2879,13 +2789,37 @@ function WeddingExperience() {
                                         tabIndex: -1,
                                         className: "catholic-hero relative isolate flex min-h-[calc(100svh-3.5rem)] flex-col items-center justify-center overflow-hidden px-5 py-16 text-center",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$reveal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Reveal"], {
-                                            className: "relative",
+                                            className: "hero-stationery relative",
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ornaments$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TinyCross"], {
-                                                    className: "mx-auto h-7 w-7 text-gold"
-                                                }, void 0, false, {
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "hero-crest",
+                                                    "aria-hidden": "true",
+                                                    children: [
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ornaments$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["BotanicalSprig"], {
+                                                            className: "hero-sprig hero-sprig-left"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/wedding-experience.tsx",
+                                                            lineNumber: 210,
+                                                            columnNumber: 17
+                                                        }, this),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ornaments$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TinyCross"], {
+                                                            className: "h-7 w-7 text-sage-dark"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/wedding-experience.tsx",
+                                                            lineNumber: 211,
+                                                            columnNumber: 17
+                                                        }, this),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ornaments$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["BotanicalSprig"], {
+                                                            className: "hero-sprig hero-sprig-right"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/wedding-experience.tsx",
+                                                            lineNumber: 212,
+                                                            columnNumber: 17
+                                                        }, this)
+                                                    ]
+                                                }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 242,
+                                                    lineNumber: 209,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2893,11 +2827,11 @@ function WeddingExperience() {
                                                     children: "The Wedding of"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 243,
+                                                    lineNumber: 214,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                                    className: "display-serif mt-6 text-[clamp(3.8rem,15vw,8rem)] leading-[.85] tracking-[-.05em] text-charcoal",
+                                                    className: "display-serif mt-6 text-[clamp(3.8rem,15vw,8rem)] leading-[.85] tracking-[-.05em] text-sage-deep",
                                                     children: [
                                                         __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].bride,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2905,52 +2839,52 @@ function WeddingExperience() {
                                                             children: "and"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 245,
+                                                            lineNumber: 216,
                                                             columnNumber: 32
                                                         }, this),
                                                         __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].groom
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 244,
+                                                    lineNumber: 215,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "mt-8 text-[11px] font-semibold uppercase tracking-[.22em] text-sage-dark",
+                                                    className: "hero-date mt-8 text-[11px] font-semibold uppercase tracking-[.22em] text-sage-dark",
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].date.display
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 247,
+                                                    lineNumber: 218,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                     href: "#invitation",
-                                                    className: "mt-12 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark",
+                                                    className: "hero-scroll mt-10 inline-flex flex-col items-center gap-2 text-[10px] uppercase tracking-[.2em] text-muted hover:text-sage-dark",
                                                     children: [
                                                         "Scroll down ",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
-                                                            className: "scroll-cue h-4 w-4 rotate-90 text-gold",
+                                                            className: "scroll-cue h-4 w-4 text-gold",
                                                             "aria-hidden": "true"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 249,
+                                                            lineNumber: 220,
                                                             columnNumber: 29
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 248,
+                                                    lineNumber: 219,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 241,
+                                            lineNumber: 208,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 240,
+                                        lineNumber: 207,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2968,7 +2902,7 @@ function WeddingExperience() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 256,
+                                                    lineNumber: 227,
                                                     columnNumber: 24
                                                 }, this) : null,
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2976,7 +2910,7 @@ function WeddingExperience() {
                                                     children: "With joy and the blessings of our families,"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 257,
+                                                    lineNumber: 228,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2989,12 +2923,12 @@ function WeddingExperience() {
                                                             children: f
                                                         }, f, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 259,
+                                                            lineNumber: 230,
                                                             columnNumber: 78
                                                         }, this))
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 258,
+                                                    lineNumber: 229,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3002,7 +2936,7 @@ function WeddingExperience() {
                                                     children: "invite you to celebrate the marriage of their beloved children"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 261,
+                                                    lineNumber: 232,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3021,12 +2955,12 @@ function WeddingExperience() {
                                                                     className: "object-cover object-[center_48%]"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 265,
+                                                                    lineNumber: 236,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                                lineNumber: 264,
+                                                                lineNumber: 235,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3036,23 +2970,23 @@ function WeddingExperience() {
                                                                     children: "together, by God's grace"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 267,
+                                                                    lineNumber: 238,
                                                                     columnNumber: 74
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                                lineNumber: 267,
+                                                                lineNumber: 238,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 263,
+                                                        lineNumber: 234,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 262,
+                                                    lineNumber: 233,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3064,14 +2998,14 @@ function WeddingExperience() {
                                                             children: "&"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 270,
+                                                            lineNumber: 241,
                                                             columnNumber: 82
                                                         }, this),
                                                         __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].groom
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 270,
+                                                    lineNumber: 241,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3080,7 +3014,7 @@ function WeddingExperience() {
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].date.display
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 271,
+                                                    lineNumber: 242,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3088,7 +3022,7 @@ function WeddingExperience() {
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].invitation.body
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 272,
+                                                    lineNumber: 243,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3098,7 +3032,7 @@ function WeddingExperience() {
                                                             className: "mx-auto h-7 w-7 text-gold"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 274,
+                                                            lineNumber: 245,
                                                             columnNumber: 17
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3106,7 +3040,7 @@ function WeddingExperience() {
                                                             children: "“What God has joined together, let no one separate.”"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 275,
+                                                            lineNumber: 246,
                                                             columnNumber: 17
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3114,13 +3048,13 @@ function WeddingExperience() {
                                                             children: "Matthew 19:6"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 276,
+                                                            lineNumber: 247,
                                                             columnNumber: 17
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 273,
+                                                    lineNumber: 244,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3129,28 +3063,28 @@ function WeddingExperience() {
                                                     children: [
                                                         "Explore ",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
-                                                            className: "scroll-cue h-4 w-4 rotate-90 text-gold",
+                                                            className: "scroll-cue h-4 w-4 text-gold",
                                                             "aria-hidden": "true"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 278,
+                                                            lineNumber: 249,
                                                             columnNumber: 170
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 278,
+                                                    lineNumber: 249,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 255,
+                                            lineNumber: 226,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 254,
+                                        lineNumber: 225,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3166,12 +3100,12 @@ function WeddingExperience() {
                                                         description: "Here is how we plan to spend the day with you, from the Nuptial Mass to our evening reception."
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 284,
+                                                        lineNumber: 255,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 284,
+                                                    lineNumber: 255,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3207,7 +3141,7 @@ function WeddingExperience() {
                                                                     "aria-hidden": "true"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 289,
+                                                                    lineNumber: 260,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3218,7 +3152,7 @@ function WeddingExperience() {
                                                                             children: t
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 290,
+                                                                            lineNumber: 261,
                                                                             columnNumber: 47
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3226,13 +3160,13 @@ function WeddingExperience() {
                                                                             children: d
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 290,
+                                                                            lineNumber: 261,
                                                                             columnNumber: 128
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 290,
+                                                                    lineNumber: 261,
                                                                     columnNumber: 21
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
@@ -3241,35 +3175,35 @@ function WeddingExperience() {
                                                                     "aria-hidden": "true"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 291,
+                                                                    lineNumber: 262,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             ]
                                                         }, href, true, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 288,
+                                                            lineNumber: 259,
                                                             columnNumber: 26
                                                         }, this);
                                                     })
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 285,
+                                                    lineNumber: 256,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 283,
+                                            lineNumber: 254,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 282,
+                                        lineNumber: 253,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$countdown$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Countdown"], {}, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 298,
+                                        lineNumber: 269,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3284,12 +3218,12 @@ function WeddingExperience() {
                                                         title: "The Programme"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 302,
+                                                        lineNumber: 273,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 302,
+                                                    lineNumber: 273,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
@@ -3303,7 +3237,7 @@ function WeddingExperience() {
                                                                         children: p.time
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                                        lineNumber: 306,
+                                                                        lineNumber: 277,
                                                                         columnNumber: 21
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3311,7 +3245,7 @@ function WeddingExperience() {
                                                                         children: p.title
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                                        lineNumber: 307,
+                                                                        lineNumber: 278,
                                                                         columnNumber: 21
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3319,23 +3253,23 @@ function WeddingExperience() {
                                                                         children: p.note
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                                        lineNumber: 307,
+                                                                        lineNumber: 278,
                                                                         columnNumber: 86
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                                lineNumber: 305,
+                                                                lineNumber: 276,
                                                                 columnNumber: 88
                                                             }, this)
                                                         }, p.time, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 305,
+                                                            lineNumber: 276,
                                                             columnNumber: 19
                                                         }, this))
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 303,
+                                                    lineNumber: 274,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$usa$2d$time$2d$selector$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["UsaTimeSelector"], {
@@ -3343,7 +3277,7 @@ function WeddingExperience() {
                                                     onChange: setUsZone
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 311,
+                                                    lineNumber: 282,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3361,18 +3295,18 @@ function WeddingExperience() {
                                                                     "aria-hidden": "true"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 313,
+                                                                    lineNumber: 284,
                                                                     columnNumber: 110
                                                                 }, this),
                                                                 event: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].ceremony
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                                lineNumber: 313,
+                                                                lineNumber: 284,
                                                                 columnNumber: 44
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 313,
+                                                            lineNumber: 284,
                                                             columnNumber: 17
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$reveal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Reveal"], {
@@ -3388,24 +3322,24 @@ function WeddingExperience() {
                                                                     "aria-hidden": "true"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 314,
+                                                                    lineNumber: 285,
                                                                     columnNumber: 124
                                                                 }, this),
                                                                 event: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].reception
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                                lineNumber: 314,
+                                                                lineNumber: 285,
                                                                 columnNumber: 57
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 314,
+                                                            lineNumber: 285,
                                                             columnNumber: 17
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 312,
+                                                    lineNumber: 283,
                                                     columnNumber: 15
                                                 }, this),
                                                 __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].dressCode ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3416,7 +3350,7 @@ function WeddingExperience() {
                                                             children: "Dress code"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 316,
+                                                            lineNumber: 287,
                                                             columnNumber: 87
                                                         }, this),
                                                         " · ",
@@ -3424,18 +3358,18 @@ function WeddingExperience() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 316,
+                                                    lineNumber: 287,
                                                     columnNumber: 36
                                                 }, this) : null
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 301,
+                                            lineNumber: 272,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 300,
+                                        lineNumber: 271,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3450,12 +3384,12 @@ function WeddingExperience() {
                                                         title: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].location.title
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 322,
+                                                        lineNumber: 293,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 322,
+                                                    lineNumber: 293,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3487,19 +3421,19 @@ function WeddingExperience() {
                                                                             "aria-hidden": "true"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 328,
+                                                                            lineNumber: 299,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         label
                                                                     ]
                                                                 }, k, true, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 326,
+                                                                    lineNumber: 297,
                                                                     columnNumber: 21
                                                                 }, this))
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 324,
+                                                            lineNumber: 295,
                                                             columnNumber: 17
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3513,7 +3447,7 @@ function WeddingExperience() {
                                                                             children: isMass ? "The sacred ceremony" : "Our reception venue"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 334,
+                                                                            lineNumber: 305,
                                                                             columnNumber: 21
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -3521,7 +3455,7 @@ function WeddingExperience() {
                                                                             children: place.venue
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 335,
+                                                                            lineNumber: 306,
                                                                             columnNumber: 21
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3529,7 +3463,7 @@ function WeddingExperience() {
                                                                             children: place.address
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 336,
+                                                                            lineNumber: 307,
                                                                             columnNumber: 21
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3544,13 +3478,13 @@ function WeddingExperience() {
                                                                                     children: "(Sri Lanka)"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                                    lineNumber: 337,
+                                                                                    lineNumber: 308,
                                                                                     columnNumber: 147
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 337,
+                                                                            lineNumber: 308,
                                                                             columnNumber: 21
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3564,7 +3498,7 @@ function WeddingExperience() {
                                                                                     "aria-hidden": "true"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                                    lineNumber: 338,
+                                                                                    lineNumber: 309,
                                                                                     columnNumber: 130
                                                                                 }, this),
                                                                                 "Open Google Maps ",
@@ -3573,19 +3507,19 @@ function WeddingExperience() {
                                                                                     "aria-hidden": "true"
                                                                                 }, void 0, false, {
                                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                                    lineNumber: 338,
+                                                                                    lineNumber: 309,
                                                                                     columnNumber: 200
                                                                                 }, this)
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                                            lineNumber: 338,
+                                                                            lineNumber: 309,
                                                                             columnNumber: 21
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 333,
+                                                                    lineNumber: 304,
                                                                     columnNumber: 19
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3599,35 +3533,35 @@ function WeddingExperience() {
                                                                         allowFullScreen: true
                                                                     }, venue, false, {
                                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                                        lineNumber: 341,
+                                                                        lineNumber: 312,
                                                                         columnNumber: 21
                                                                     }, this)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                                    lineNumber: 340,
+                                                                    lineNumber: 311,
                                                                     columnNumber: 19
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 332,
+                                                            lineNumber: 303,
                                                             columnNumber: 17
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 323,
+                                                    lineNumber: 294,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 321,
+                                            lineNumber: 292,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 320,
+                                        lineNumber: 291,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3643,12 +3577,12 @@ function WeddingExperience() {
                                                         description: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].rsvp.deadline
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 350,
+                                                        lineNumber: 321,
                                                         columnNumber: 23
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 350,
+                                                    lineNumber: 321,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$reveal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Reveal"], {
@@ -3656,29 +3590,29 @@ function WeddingExperience() {
                                                     className: "mt-10 border-y border-line bg-ivory p-4 sm:p-11",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$rsvp$2d$form$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["RsvpForm"], {}, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 351,
+                                                        lineNumber: 322,
                                                         columnNumber: 95
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 351,
+                                                    lineNumber: 322,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 349,
+                                            lineNumber: 320,
                                             columnNumber: 13
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 348,
+                                        lineNumber: 319,
                                         columnNumber: 11
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 239,
+                                lineNumber: 206,
                                 columnNumber: 9
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
@@ -3690,12 +3624,12 @@ function WeddingExperience() {
                                             className: "h-20 w-20"
                                         }, void 0, false, {
                                             fileName: "[project]/components/wedding-experience.tsx",
-                                            lineNumber: 357,
+                                            lineNumber: 328,
                                             columnNumber: 54
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 357,
+                                        lineNumber: 328,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3703,7 +3637,7 @@ function WeddingExperience() {
                                         children: "Save the date"
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 358,
+                                        lineNumber: 329,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3711,7 +3645,7 @@ function WeddingExperience() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].date.short
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 359,
+                                        lineNumber: 330,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3719,14 +3653,14 @@ function WeddingExperience() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].invitation.signoff
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 360,
+                                        lineNumber: 331,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ornaments$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DividerOrnament"], {
                                         className: "mt-6"
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 361,
+                                        lineNumber: 332,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3741,14 +3675,14 @@ function WeddingExperience() {
                                                         "aria-hidden": "true"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/wedding-experience.tsx",
-                                                        lineNumber: 363,
+                                                        lineNumber: 334,
                                                         columnNumber: 50
                                                     }, this),
                                                     "Add to calendar"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/wedding-experience.tsx",
-                                                lineNumber: 363,
+                                                lineNumber: 334,
                                                 columnNumber: 13
                                             }, this),
                                             __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["wedding"].contacts.map((c)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -3760,20 +3694,20 @@ function WeddingExperience() {
                                                             "aria-hidden": "true"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/wedding-experience.tsx",
-                                                            lineNumber: 364,
+                                                            lineNumber: 335,
                                                             columnNumber: 266
                                                         }, this),
                                                         c.label
                                                     ]
                                                 }, c.tel, true, {
                                                     fileName: "[project]/components/wedding-experience.tsx",
-                                                    lineNumber: 364,
+                                                    lineNumber: 335,
                                                     columnNumber: 42
                                                 }, this))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 362,
+                                        lineNumber: 333,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3781,7 +3715,7 @@ function WeddingExperience() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$config$2f$wedding$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["coupleNames"]
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 366,
+                                        lineNumber: 337,
                                         columnNumber: 11
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3789,35 +3723,35 @@ function WeddingExperience() {
                                         children: "With God's grace and all our love"
                                     }, void 0, false, {
                                         fileName: "[project]/components/wedding-experience.tsx",
-                                        lineNumber: 367,
+                                        lineNumber: 338,
                                         columnNumber: 11
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/wedding-experience.tsx",
-                                lineNumber: 356,
+                                lineNumber: 327,
                                 columnNumber: 9
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/wedding-experience.tsx",
-                        lineNumber: 220,
+                        lineNumber: 193,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/wedding-experience.tsx",
-                lineNumber: 217,
+                lineNumber: 190,
                 columnNumber: 7
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/components/wedding-experience.tsx",
-        lineNumber: 177,
+        lineNumber: 152,
         columnNumber: 5
     }, this);
 }
-_s(WeddingExperience, "HucKXvyvu5PAstpe2ke60l2RkSA=", false, function() {
+_s(WeddingExperience, "7+F3IzzMzFY84YcdCjJHGQAGayg=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$utils$2f$reduced$2d$motion$2f$use$2d$reduced$2d$motion$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useReducedMotion"]
     ];
