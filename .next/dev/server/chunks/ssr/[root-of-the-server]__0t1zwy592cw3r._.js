@@ -1,5 +1,4 @@
 module.exports = [
-(()=>{"use strict";return[
 "[next]/internal/font/google/cormorant_garamond_b989fc38.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -21,6 +20,13 @@ if (__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$c
 }
 const __TURBOPACK__default__export__ = fontData;
 }),
+"[next]/internal/font/google/cormorant_garamond_b989fc38.module.css [app-rsc] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+  "className": "cormorant_garamond_b989fc38-module__GC7idq__className",
+  "variable": "cormorant_garamond_b989fc38-module__GC7idq__variable",
+});
+}),
 "[next]/internal/font/google/inter_e0d54c7a.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -41,6 +47,13 @@ if (__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$i
     fontData.variable = __TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$inter_e0d54c7a$2e$module$2e$css__$5b$app$2d$rsc$5d$__$28$css__module$29$__["default"].variable;
 }
 const __TURBOPACK__default__export__ = fontData;
+}),
+"[next]/internal/font/google/inter_e0d54c7a.module.css [app-rsc] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+  "className": "inter_e0d54c7a-module__6VMLkq__className",
+  "variable": "inter_e0d54c7a-module__6VMLkq__variable",
+});
 }),
 "[project]/app/layout.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -100,26 +113,67 @@ const metadata = {
 const viewport = {
     width: "device-width",
     initialScale: 1,
-    themeColor: "#fcfbf5"
+    themeColor: "#f5f1eb"
 };
 function RootLayout({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("html", {
         lang: "en",
         className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$cormorant_garamond_b989fc38$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].variable} ${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$inter_e0d54c7a$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].variable}`,
-        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
-            className: "bg-ivory font-sans text-charcoal antialiased",
-            children: children
-        }, void 0, false, {
-            fileName: "[project]/app/layout.tsx",
-            lineNumber: 60,
-            columnNumber: 7
-        }, this)
-    }, void 0, false, {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("head", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
+                        rel: "preload",
+                        as: "image",
+                        href: "/images/image1.jpg"
+                    }, void 0, false, {
+                        fileName: "[project]/app/layout.tsx",
+                        lineNumber: 62,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
+                        rel: "preload",
+                        as: "image",
+                        href: "/images/image2.jpg"
+                    }, void 0, false, {
+                        fileName: "[project]/app/layout.tsx",
+                        lineNumber: 63,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("link", {
+                        rel: "preload",
+                        as: "image",
+                        href: "/church-entrance-poster.jpg"
+                    }, void 0, false, {
+                        fileName: "[project]/app/layout.tsx",
+                        lineNumber: 64,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/app/layout.tsx",
+                lineNumber: 60,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
+                className: "bg-ivory font-sans text-charcoal antialiased",
+                children: children
+            }, void 0, false, {
+                fileName: "[project]/app/layout.tsx",
+                lineNumber: 66,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
         fileName: "[project]/app/layout.tsx",
         lineNumber: 59,
         columnNumber: 5
     }, this);
 }
+}),
+"[project]/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)", (function(__turbopack_context__){
+
+__turbopack_context__.n(__turbopack_context__.i("[project]/app/layout.tsx [app-rsc] (ecmascript)"));
 }),
 "[project]/config/wedding.ts [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -149,8 +203,8 @@ const wedding = {
     },
     // Families named in the parents' invitation block. EDIT to the real names.
     families: {
-        bride: "Mr. & Mrs. (Bride's parents)",
-        groom: "Mr. & Mrs. (Groom's parents)"
+        bride: "Mr. & Mrs. De Silva",
+        groom: "Mr. & Mrs. Vithanage"
     },
     // Order of the day shown as the programme timeline.
     programme: [
@@ -178,12 +232,12 @@ const wedding = {
     // Phone numbers for the call buttons (international format). EDIT.
     contacts: [
         {
-            label: "Call the bride's family",
-            tel: "+94000000000"
+            label: "Call the bride",
+            tel: "+94763794742"
         },
         {
-            label: "Call the groom's family",
-            tel: "+94000000001"
+            label: "Call the groom",
+            tel: "+94770807813"
         }
     ],
     verse: {
@@ -193,8 +247,8 @@ const wedding = {
     invitation: {
         eyebrow: "Together with our families",
         heading: "Our sacred promise",
-        body: "With grateful hearts and God's abundant blessings, we joyfully invite you to witness our marriage in the presence of the Lord and celebrate this new chapter with us. Your prayers and presence would make our day even more meaningful.",
-        signoff: "We would be honoured to share this beautiful day with you."
+        body: "With grateful hearts, we invite you to witness our marriage before God and celebrate with us as we begin our life together. It would mean so much to have you there, sharing in our joy and keeping us in your prayers.",
+        signoff: "We would love to share this day with you."
     },
     ceremony: {
         title: "The Nuptial Mass",
@@ -213,7 +267,7 @@ const wedding = {
         venue: "Royal Ramsess Wedding Hall",
         address: "Negombo, Sri Lanka",
         time: "7:00 PM",
-        note: "An evening of wonderful company, heartfelt toasts and celebration."
+        note: "Join us for dinner, heartfelt toasts and dancing as we celebrate together."
     },
     // Optional: set to an empty string to hide the dress-code line.
     dressCode: "Formal / Festive attire",
@@ -236,25 +290,6 @@ const coupleNames = `${wedding.bride} & ${wedding.groom}`;
 "use strict";
 
 module.exports = __turbopack_context__.r("[project]/node_modules/next/dist/server/route-modules/app-page/module.compiled.js [app-rsc] (ecmascript)").vendored['react-rsc'].ReactJsxDevRuntime;
-}),
-]})(),
-"[next]/internal/font/google/cormorant_garamond_b989fc38.module.css [app-rsc] (css module)", ((__turbopack_context__) => {
-
-__turbopack_context__.v({
-  "className": "cormorant_garamond_b989fc38-module__GC7idq__className",
-  "variable": "cormorant_garamond_b989fc38-module__GC7idq__variable",
-});
-}),
-"[next]/internal/font/google/inter_e0d54c7a.module.css [app-rsc] (css module)", ((__turbopack_context__) => {
-
-__turbopack_context__.v({
-  "className": "inter_e0d54c7a-module__6VMLkq__className",
-  "variable": "inter_e0d54c7a-module__6VMLkq__variable",
-});
-}),
-"[project]/app/layout.tsx [app-rsc] (ecmascript, Next.js Server Component)", (function(__turbopack_context__){
-
-__turbopack_context__.n(__turbopack_context__.i("[project]/app/layout.tsx [app-rsc] (ecmascript)"));
 }),
 ];
 
