@@ -1,3 +1,5 @@
+> Historical version: opening and music instructions below are superseded by `HINGED_ENVELOPE_UPDATE.md`.
+
 # Anjani & Vihan — editorial invitation update
 
 This version is based on `Anjani-Vihan-Refined-Wedding-Invitation.zip`.

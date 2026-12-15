@@ -70,19 +70,29 @@ test('editorial photo and text-free envelope remain accessible', () => {
   const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
   assert.match(envelope, /aria-label="Open wedding invitation"/);
   assert.match(envelope, /src="\/envelope-olive.webp"/);
-  assert.doesNotMatch(envelope, /<p[ >]|<span[ >]|Tap to open/);
+  assert.doesNotMatch(envelope, /Tap to open|<video/);
+  assert.match(envelope, /className="envelope-hinged-flap"/);
+  assert.match(css, /@keyframes envelope-flap-unfold/);
+  assert.match(css, /transform-origin: 50% 0%/);
+  assert.match(css, /rotateX\(175deg\)/);
+  assert.match(css, /@keyframes envelope-card-rise/);
+  assert.doesNotMatch(css, /@keyframes editorial-envelope-open/);
   assert.match(gallery, /<figcaption/);
   assert.match(gallery, /object-contain/);
   assert.doesNotMatch(gallery, /BotanicalSprig|av-photo-expand/);
   assert.match(css, /aspect-ratio: 1242\/1629; border-radius: 3px/);
 });
-test('new song uses official service and optional authorised audio, not old recording', () => {
+test('bundled background music is available on opening; external player removed', () => {
   const music = readFileSync(new URL('../config/music.ts', import.meta.url), 'utf8');
   const control = readFileSync(new URL('../components/background-music.tsx', import.meta.url), 'utf8');
+  const experience = readFileSync(new URL('../components/wedding-experience.tsx', import.meta.url), 'utf8');
   assert.match(music, /The Vow \(Wedding Version\)/);
-  assert.match(music, /2026-08-07/);
   assert.match(music, /NEXT_PUBLIC_WEDDING_MUSIC_URL/);
+  assert.match(music, /audioUrl: authorisedRecording \|\| "\/audio\/wedding-instrumental.mp3"/);
+  assert.ok(readFileSync(new URL('../public/audio/wedding-instrumental.mp3', import.meta.url)).length > 100000);
   assert.match(control, /src=\{weddingMusic.audioUrl\}/);
-  assert.match(control, /src=\{weddingMusic.embedUrl\}/);
-  assert.doesNotMatch(control, /src="\/music.mp3"/);
+  assert.match(control, /audio.play\(\)/);
+  assert.match(control, /preload="auto" loop/);
+  assert.doesNotMatch(control, /iframe|embedUrl|playerOpen/);
+  assert.ok(experience.indexOf('musicRef.current?.start()') < experience.indexOf('setPhase("opening")'));
 });
