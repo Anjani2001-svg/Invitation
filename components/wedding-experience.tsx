@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, CalendarDays, Church, Heart, MapPin, Navigation, Phone, Play } from "lucide-react";
 import { wedding, coupleNames } from "@/config/wedding";
@@ -14,6 +13,10 @@ import { SectionTitle } from "@/components/section-title";
 import { UsaTimeSelector } from "@/components/usa-time-selector";
 import { type UsTimeZone } from "@/lib/us-time";
 import { InvitationFeathers } from "@/components/invitation-feathers";
+import { OurStoryGallery } from "@/components/our-story-gallery";
+import { ProgrammeCarousel } from "@/components/programme-carousel";
+import { BackgroundMusic } from "@/components/background-music";
+import { CopyAddress } from "@/components/copy-address";
 
 // UPDATED: one explicit sequence; the invitation is not mounted until the video fades.
 const INTRO_VIDEO = "/videos/intro.mp4";
@@ -142,7 +145,7 @@ export function WeddingExperience() {
     if (phaseRef.current !== "video") return;
     changePhase("fading");
     videoRef.current?.pause();
-    // No separate background soundtrack: only the intro video can play audio.
+    // BackgroundMusic mounts only once the intro is paused and removed.
     afterTransition(() => changePhase("invitation"), reduced ? 0 : 450);
   }
 
@@ -179,6 +182,7 @@ export function WeddingExperience() {
                 disabled={opening} className="envelope-button">
                 <span className="envelope-door envelope-door-left" aria-hidden="true" />
                 <span className="envelope-door envelope-door-right" aria-hidden="true" />
+                <span className="av-envelope-seal" aria-hidden="true"><TinyCross /><svg viewBox="0 0 48 24" fill="none"><circle cx="18" cy="12" r="9" stroke="currentColor" strokeWidth="1.2"/><circle cx="30" cy="12" r="9" stroke="currentColor" strokeWidth="1.2"/></svg></span>
                 <span className="envelope-hint">Tap to open</span>
               </button>
             </div>
@@ -197,6 +201,7 @@ export function WeddingExperience() {
             <a href="#home" className="flex shrink-0 items-center gap-2 display-serif text-2xl text-sage-dark" aria-label="Back to top">
               {wedding.bride[0]}<span className="italic text-gold">&</span>{wedding.groom[0]}<TinyCross className="h-4 w-4 text-gold" />
             </a>
+            <BackgroundMusic />
             <nav aria-label="Wedding sections" className="invitation-nav flex flex-wrap items-center justify-end gap-x-3 gap-y-1 sm:gap-8">
               {NAV.map(([href, label]) => <a key={href} href={href} className="text-[10px] font-semibold uppercase tracking-[.14em] text-muted hover:text-sage-dark sm:text-[11px]">{label}</a>)}
             </nav>
@@ -230,14 +235,7 @@ export function WeddingExperience() {
                 {[wedding.families.bride, wedding.families.groom].map((f) => <p key={f} className="display-serif text-2xl text-charcoal">{f}</p>)}
               </div>
               <p className="mt-6 text-sm leading-7 text-muted">invite you to celebrate the marriage of their beloved children</p>
-              <div className="wedding-photo-wrap relative mx-auto my-10 w-full max-w-[340px] py-8">
-                <div className="wedding-photo-card relative mx-auto w-[84%]">
-                  <div className="wedding-photo-image relative aspect-[4/4.95] overflow-hidden bg-sage-light">
-                    <Image src="/couple.jpg" alt={`Portrait of ${coupleNames}`} fill priority sizes="340px" className="object-cover object-[center_48%]" />
-                  </div>
-                  <div className="flex h-14 items-center justify-center"><span className="wedding-photo-note">together, by God&apos;s grace</span></div>
-                </div>
-              </div>
+              <OurStoryGallery />
               <p className="display-serif text-5xl text-charcoal">{wedding.bride}<span className="mx-3 italic text-gold-deep">&</span>{wedding.groom}</p>
               <a href="#rsvp" className="mt-4 inline-block text-[11px] font-semibold uppercase tracking-[.2em] text-sage-dark underline-offset-4 hover:underline">{wedding.date.display}</a>
               <p className="mx-auto mt-8 max-w-xl text-[15px] leading-[2] text-muted">{wedding.invitation.body}</p>
@@ -271,6 +269,7 @@ export function WeddingExperience() {
           <section id="programme" className="px-6 py-20 sm:py-28">
             <div className="mx-auto max-w-5xl">
               <Reveal><SectionTitle eyebrow={wedding.date.display} title="The Programme" /></Reveal>
+              <ProgrammeCarousel />
               <ol className="relative mx-auto mt-12 max-w-xl text-center">
                 {wedding.programme.map((p) => (
                   <li key={p.time} className="programme-entry relative pb-9 last:pb-0"><Reveal>
@@ -300,13 +299,16 @@ export function WeddingExperience() {
                     </button>
                   ))}
                 </div>
-                <div className="grid lg:grid-cols-[.85fr_1.15fr]">
+                <div key={venue} className="av-venue-reveal grid lg:grid-cols-[.85fr_1.15fr]">
                   <div className="flex flex-col justify-center px-7 py-10 sm:px-10">
                     <p className="kicker text-gold-deep">{isMass ? "The sacred ceremony" : "Our reception venue"}</p>
                     <h3 className="display-serif mt-3 text-4xl leading-tight">{place.venue}</h3>
                     <p className="mt-4 text-sm text-muted">{place.address}</p>
                     <p className="mt-1 text-sm text-sage-dark">{wedding.date.display} · {isMass ? wedding.ceremony.time : wedding.reception.time} <span className="text-muted">(Sri Lanka)</span></p>
-                    <a href={place.directionsUrl} target="_blank" rel="noopener noreferrer" className={`${btn} mt-7 self-start`}><Navigation className="h-4 w-4" aria-hidden="true" />Open Google Maps <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>
+                    <div className="mt-7 flex flex-wrap items-start gap-3">
+                    <a href={place.directionsUrl} target="_blank" rel="noopener noreferrer" className={`${btn} self-start`}><Navigation className="h-4 w-4" aria-hidden="true" />Open Google Maps <ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>
+                    <CopyAddress key={venue} address={`${place.venue}, ${place.address}`} />
+                    </div>
                   </div>
                   <div className="relative min-h-[300px] bg-sage-light/50">
                     <iframe key={venue} title={`Google Maps: ${place.venue}`} src={place.mapEmbedUrl} className="absolute inset-0 h-full w-full border-0" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen />

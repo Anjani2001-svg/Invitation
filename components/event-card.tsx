@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { wedding } from "@/config/wedding";
 import { CalendarActions } from "@/components/calendar-actions";
 import { SacredSeal } from "@/components/ornaments";
+import { WeddingArt } from "@/components/wedding-art";
 import { getWeddingCalendarEvent, type WeddingCalendarKind } from "@/lib/calendar";
 import { getUsWeddingTime, US_TIME_ZONES, type UsTimeZone } from "@/lib/us-time";
 
@@ -34,7 +35,7 @@ export function EventCard({
   const directionsUrl = event.directionsUrl || (eventKind === "reception" ? wedding.location.directionsUrl : "");
 
   return (
-    <article className="relative flex h-full flex-col overflow-hidden border-t border-line bg-ivory px-5 pb-8 pt-8 sm:px-8 sm:pb-10 sm:pt-10">
+    <article className="av-event-card relative flex h-full flex-col overflow-hidden border-t border-line bg-ivory px-5 pb-8 pt-8 sm:px-8 sm:pb-10 sm:pt-10">
       {eventKind === "ceremony" ? <SacredSeal className="pointer-events-none absolute -right-13 top-34 h-50 w-50 opacity-[.09]" /> : null}
       <span className="absolute right-7 top-8 display-serif text-3xl text-gold-deep sm:right-10">{number}</span>
       <div className="flex h-14 w-14 items-center justify-center rounded-sm text-sage-dark">
@@ -42,6 +43,7 @@ export function EventCard({
       </div>
       <p className="kicker mt-9 text-gold-deep">{event.label}</p>
       <h3 className="display-serif mt-3 text-[2.75rem] leading-[.98] text-charcoal sm:text-5xl">{event.title}</h3>
+      <WeddingArt kind={eventKind === "ceremony" ? "mass" : "reception"} className="av-event-art" />
       <div className="my-8 h-px w-full bg-line" />
       <div className="space-y-5 text-sm leading-6">
         <div className="flex items-start gap-4">

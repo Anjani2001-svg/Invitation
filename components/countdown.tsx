@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { wedding } from "@/config/wedding";
 import { Reveal } from "@/components/reveal";
+import { SaveTheDateScroll } from "@/components/save-the-date-scroll";
 
 function remaining(target: number, now: number) {
   const totalSeconds = Math.max(0, Math.floor((target - now) / 1000));
@@ -37,6 +38,7 @@ export function Countdown() {
       <Reveal className="relative mx-auto max-w-4xl text-center">
         <p className="kicker text-gold-deep">Until our Nuptial Mass</p>
         <h2 className="display-serif mt-5 text-5xl tracking-tight text-charcoal sm:text-6xl">The day we say “I do”</h2>
+        <SaveTheDateScroll />
         {Number.isNaN(target) ? (
           <p className="mt-8 text-sm text-sage-dark">Our special day is on its way.</p>
         ) : isPast ? (
