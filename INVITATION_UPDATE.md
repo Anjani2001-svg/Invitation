@@ -1,3 +1,5 @@
+> Historical notes only. For the current simplified invitation, see `REFINED_INVITATION.md`. The opening screen and intro video described below are no longer used.
+
 # Invitation website — targeted update
 
 This package contains ONLY the changed or added files for the supplied `Invitation-main` project.

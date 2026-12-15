@@ -4,6 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { wedding } from '../config/wedding.ts';
 import { sameDayStartIso, addMinutesIso, calendarUtcStamp, googleCalendarUrl, weddingIcs } from '../lib/calendar-core.ts';
 import { getUsWeddingTime } from '../lib/us-time.ts';
+import { validateRsvp } from '../lib/rsvp.ts';
 
 const mass = { id: 'ceremony', title: 'Nuptial Mass', startIso: wedding.date.iso, endIso: addMinutesIso(wedding.date.iso, 120), location: `${wedding.ceremony.venue}, ${wedding.ceremony.address}`, description: wedding.ceremony.note, timezone: 'Asia/Colombo' };
 const receptionStart = sameDayStartIso(wedding.date.iso, wedding.reception.time);
@@ -33,18 +34,29 @@ test('Google Calendar preserves both individual times and location', () => {
     assert.equal(url.searchParams.get('location'), event.location);
   }
 });
-test('all original page sections remain in the original order', () => {
+test('compact invitation has direct entry and five ordered sections', () => {
   const source = readFileSync(new URL('../components/wedding-experience.tsx', import.meta.url), 'utf8');
-  const anchors = ['id="home"', 'id="invitation"', 'id="details"', '<Countdown />', 'id="programme"', 'id="location"', 'id="rsvp"', '<footer'];
+  const anchors = ['id="home"', '<OurStoryGallery />', 'id="invitation"', '<Countdown />', 'id="programme"', 'id="location"', 'id="rsvp"', '<footer'];
   let prior = -1;
   for (const anchor of anchors) { const at = source.indexOf(anchor); assert.ok(at > prior, anchor); prior = at; }
-  assert.ok(source.includes('<RsvpForm />'));
-  assert.ok(source.includes('<UsaTimeSelector'));
-  assert.ok(source.includes('wedding.programme.map'));
-  assert.ok(source.includes('<OurStoryGallery />'));
+  for (const obsolete of ['<video', 'envelope-button', 'Tap to open', '<iframe', 'wedding.programme.map']) assert.ok(!source.includes(obsolete), obsolete);
+  assert.match(source, /<RsvpForm \/>/);
+  assert.match(source, /<UsaTimeSelector/);
+  assert.match(source, /<ProgrammeCarousel \/>/);
+  assert.equal((source.match(/<EventCard /g)||[]).length, 2);
 });
-test('required original media and RSVP endpoint remain present', () => {
-  for (const path of ['public/images/image1.jpg', 'public/images/image2.jpg', 'public/couple.jpg', 'public/videos/intro.mp4', 'public/music.mp3', 'app/api/rsvp/route.ts']) {
-    assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), path);
-  }
+test('original couple portrait, soundtrack and RSVP endpoint remain; intro video removed', () => {
+  for (const path of ['public/images/image1.jpg', 'public/images/image2.jpg', 'public/couple.jpg', 'public/music.mp3', 'app/api/rsvp/route.ts']) assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), path);
+  for (const path of ['public/videos/intro.mp4', 'public/church-entrance.mp4', 'public/church-entrance-poster.jpg']) assert.ok(!existsSync(new URL(`../${path}`, import.meta.url)), path);
+  assert.doesNotMatch(readFileSync(new URL('../app/layout.tsx', import.meta.url), 'utf8'), /church-entrance/);
+});
+test('compact RSVP preserves the optional phone field in the API contract', () => {
+  const base = { name: 'Test Guest', phone: '', attending: 'Yes', guests: 2, message: 'Blessings', website: '' };
+  const accepted = validateRsvp(base);
+  assert.equal(accepted.success, true);
+  assert.deepEqual(accepted.data, { name: 'Test Guest', phone: '', attending: 'Yes', guests: 2, message: 'Blessings' });
+  const declined = validateRsvp({...base, attending: 'No'});
+  assert.equal(declined.success, true);
+  assert.equal(declined.data.guests, 0);
+  assert.equal(validateRsvp({...base, guests: 6}).success, false);
 });

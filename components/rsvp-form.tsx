@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { FormEvent } from "react";
-import { ArrowRight, CalendarPlus2, Check, CheckCircle2, LoaderCircle } from "lucide-react";
+import { ArrowRight, Check, CheckCircle2, LoaderCircle } from "lucide-react";
 import { validateRsvp, type Attendance, type RsvpErrors } from "@/lib/rsvp";
 import { wedding } from "@/config/wedding";
 
@@ -10,7 +10,6 @@ type Status = "idle" | "submitting" | "success";
 
 export function RsvpForm() {
   const [name, setName] = useState("");
-  const [phone, setPhone] = useState("");
   const [attending, setAttending] = useState<Attendance | "">("");
   const [guests, setGuests] = useState(1);
   const [message, setMessage] = useState("");
@@ -31,7 +30,7 @@ export function RsvpForm() {
     setServerError("");
     setErrors({});
 
-    const payload = { name, phone, attending, guests: attending === "Yes" ? guests : 0, message, website };
+    const payload = { name, phone: "", attending, guests: attending === "Yes" ? guests : 0, message, website };
     const validation = validateRsvp(payload);
     if (!validation.success) {
       setErrors(validation.errors);
@@ -63,7 +62,6 @@ export function RsvpForm() {
 
   function reset() {
     setName("");
-    setPhone("");
     setAttending("");
     setGuests(1);
     setMessage("");
@@ -75,7 +73,7 @@ export function RsvpForm() {
 
   if (status === "success") {
     return (
-      <div className="flex min-h-[440px] flex-col items-center justify-center px-5 py-16 text-center" role="status" aria-live="polite">
+      <div className="flex min-h-[300px] flex-col items-center justify-center px-4 py-8 text-center" role="status" aria-live="polite">
         <span className="flex h-18 w-18 items-center justify-center rounded-sm text-sage-dark">
           <CheckCircle2 className="h-9 w-9" strokeWidth={1.3} aria-hidden="true" />
         </span>
@@ -88,15 +86,6 @@ export function RsvpForm() {
             ? "We’re so glad you can be there. We look forward to seeing you on our wedding day."
             : "We'll miss celebrating with you, but we're grateful for your love and prayers."}
         </p>
-        {submittedAttendance === "Yes" ? (
-          <a
-            href="#programme"
-            className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-sm bg-sage-dark px-6 text-[11px] font-semibold uppercase tracking-[.1em] text-white hover:bg-sage-deep"
-          >
-            <CalendarPlus2 className="h-4 w-4" aria-hidden="true" />
-            Save the wedding date to your calendar
-          </a>
-        ) : null}
         <button type="button" onClick={reset} className="mt-8 text-xs font-semibold uppercase tracking-[.14em] text-sage-dark underline underline-offset-5">
           Send another response
         </button>
@@ -107,8 +96,8 @@ export function RsvpForm() {
   const loading = status === "submitting";
 
   return (
-    <form onSubmit={handleSubmit} noValidate aria-busy={loading} className="grid gap-6 sm:gap-7">
-      <div className="grid gap-6 sm:grid-cols-2 sm:gap-5">
+    <form onSubmit={handleSubmit} noValidate aria-busy={loading} className="grid gap-5">
+      <div className="grid gap-4">
         <div>
           <label htmlFor="rsvp-name" className="mb-2.5 block text-xs font-semibold tracking-wide text-charcoal">
             Full name <span className="text-gold" aria-label="required">*</span>
@@ -130,25 +119,7 @@ export function RsvpForm() {
           />
           {errors.name ? <p id="name-error" className="mt-2 text-xs text-gold-deep">{errors.name}</p> : null}
         </div>
-        <div>
-          <label htmlFor="rsvp-phone" className="mb-2.5 block text-xs font-semibold tracking-wide text-charcoal">Phone number <span className="font-normal text-muted">(optional)</span></label>
-          <input
-            id="rsvp-phone"
-            className="input-field"
-            type="tel"
-            name="phone"
-            inputMode="tel"
-            autoComplete="tel"
-            maxLength={30}
-            placeholder="+94 ..."
-            value={phone}
-            aria-invalid={!!errors.phone}
-            aria-describedby={errors.phone ? "phone-error" : undefined}
-            onChange={(e) => { setPhone(e.target.value); clearField("phone"); }}
-            disabled={loading}
-          />
-          {errors.phone ? <p id="phone-error" className="mt-2 text-xs text-gold-deep">{errors.phone}</p> : null}
-        </div>
+
       </div>
 
       <fieldset>
@@ -202,18 +173,17 @@ export function RsvpForm() {
         <label htmlFor="rsvp-message" className="mb-2.5 block text-xs font-semibold tracking-wide text-charcoal">A note to the couple <span className="font-normal text-muted">(optional)</span></label>
         <textarea
           id="rsvp-message"
-          className="input-field min-h-32 resize-y"
+          className="input-field min-h-24 resize-y"
           name="message"
-          rows={4}
+          rows={3}
           maxLength={500}
-          placeholder="Your wishes, blessings or a little message..."
+          placeholder="Your wishes and blessings..."
           value={message}
           aria-invalid={!!errors.message}
           aria-describedby={errors.message ? "message-error" : undefined}
           onChange={(e) => { setMessage(e.target.value); clearField("message"); }}
           disabled={loading}
         />
-        <p className="mt-2 text-right text-[11px] text-muted">{message.length}/500</p>
         {errors.message ? <p id="message-error" className="text-xs text-gold-deep">{errors.message}</p> : null}
       </div>
 

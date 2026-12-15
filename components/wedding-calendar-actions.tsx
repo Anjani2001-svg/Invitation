@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarDays, Download } from "lucide-react";
+import { CalendarDays, ChevronDown, Download } from "lucide-react";
 import { getWeddingCalendarEvent } from "@/lib/calendar";
 import { googleCalendarUrl, weddingIcs } from "@/lib/calendar-core";
 
@@ -19,14 +19,16 @@ export function WeddingCalendarActions() {
     window.setTimeout(() => URL.revokeObjectURL(url), 5000);
   }
   return (
-    <div className="av-calendar" role="group" aria-label="Save the wedding day to your calendar">
-      <p className="kicker text-sage-dark">Save to your calendar</p>
+    <details className="refined-disclosure refined-calendar">
+      <summary><CalendarDays size={17} aria-hidden="true" /><span>Add to calendar</span><ChevronDown size={16} aria-hidden="true" /></summary>
+      <div className="refined-disclosure-content">
       <div className="av-calendar-grid">
         <a className="av-outline-button" href={googleCalendarUrl(mass)} target="_blank" rel="noopener noreferrer"><CalendarDays size={16} aria-hidden="true" /> Google · Mass</a>
         <a className="av-outline-button" href={googleCalendarUrl(reception)} target="_blank" rel="noopener noreferrer"><CalendarDays size={16} aria-hidden="true" /> Google · Reception</a>
         <button type="button" onClick={downloadBoth} className="av-primary-button av-calendar-both"><Download size={16} aria-hidden="true" /> Both events · Apple / Outlook (.ics)</button>
       </div>
-      <p className="av-calendar-help">Google saves each event separately. Open the calendar file to import both events into a compatible calendar.</p>
-    </div>
+      <p className="av-calendar-help">Save each event in Google, or import both using the calendar file.</p>
+      </div>
+    </details>
   );
 }

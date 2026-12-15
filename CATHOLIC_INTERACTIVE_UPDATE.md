@@ -1,3 +1,5 @@
+> Historical notes only. For the current simplified invitation, see `REFINED_INVITATION.md`. The opening screen and intro video described below are no longer used.
+
 # Anjani & Vihan | Catholic interactive invitation
 
 This is the approved feature-only update to `Invitation-main (2).zip`. The original Next.js application, content, section order, wedding details, Catholic theme, personal assets, and RSVP implementation remain intact. This document supersedes older implementation notes in `INVITATION_UPDATE.md` where they conflict with this update.

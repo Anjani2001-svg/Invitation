@@ -58,10 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${headings.variable} ${body.variable}`}>
       <head>
-        {/* UPDATED: fetch both reference images before the intro transitions. */}
-        <link rel="preload" as="image" href="/images/image1.jpg" />
         <link rel="preload" as="image" href="/images/image2.jpg" />
-        <link rel="preload" as="image" href="/church-entrance-poster.jpg" />
       </head>
       <body className="bg-ivory font-sans text-charcoal antialiased">
         {children}

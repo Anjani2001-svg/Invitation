@@ -1,82 +1,24 @@
-import { ArrowUpRight, Clock3, Globe2, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import type { ReactNode } from "react";
 import { wedding } from "@/config/wedding";
-import { CalendarActions } from "@/components/calendar-actions";
-import { SacredSeal } from "@/components/ornaments";
-import { WeddingArt } from "@/components/wedding-art";
-import { getWeddingCalendarEvent, type WeddingCalendarKind } from "@/lib/calendar";
-import { getUsWeddingTime, US_TIME_ZONES, type UsTimeZone } from "@/lib/us-time";
+import { CopyAddress } from "@/components/copy-address";
+import type { WeddingCalendarKind } from "@/lib/calendar";
 
-type EventData = {
-  title: string;
-  label: string;
-  venue: string;
-  address: string;
-  time: string;
-  note: string;
-  directionsUrl?: string;
-};
+type EventData = { title: string; label: string; venue: string; address: string; time: string; note: string; directionsUrl?: string };
 
-export function EventCard({
-  number,
-  icon,
-  event,
-  eventKind,
-  usZone,
-}: {
-  number: string;
-  icon: ReactNode;
-  event: EventData;
-  eventKind: WeddingCalendarKind;
-  usZone: UsTimeZone;
-}) {
-  const usTime = getUsWeddingTime(getWeddingCalendarEvent(eventKind).startIso, usZone);
-  const usZoneLabel = US_TIME_ZONES.find((zone) => zone.id === usZone)?.label;
-  const directionsUrl = event.directionsUrl || (eventKind === "reception" ? wedding.location.directionsUrl : "");
-
+/** One compact card per venue, with no repeated maps or calendar actions. */
+export function EventCard({ icon, event, eventKind }: { icon: ReactNode; event: EventData; eventKind: WeddingCalendarKind }) {
+  const directionsUrl = event.directionsUrl || (eventKind === "ceremony" ? wedding.ceremony.directionsUrl : wedding.location.directionsUrl);
   return (
-    <article className="av-event-card relative flex h-full flex-col overflow-hidden border-t border-line bg-ivory px-5 pb-8 pt-8 sm:px-8 sm:pb-10 sm:pt-10">
-      {eventKind === "ceremony" ? <SacredSeal className="pointer-events-none absolute -right-13 top-34 h-50 w-50 opacity-[.09]" /> : null}
-      <span className="absolute right-7 top-8 display-serif text-3xl text-gold-deep sm:right-10">{number}</span>
-      <div className="flex h-14 w-14 items-center justify-center rounded-sm text-sage-dark">
-        {icon}
+    <article className="refined-event-card">
+      <div className="refined-event-top"><span className="refined-event-icon">{icon}</span><p className="kicker text-gold-deep">{event.label}</p></div>
+      <h3 className="display-serif">{event.title}</h3>
+      <p className="refined-event-time">{event.time} <span>· Sri Lanka time</span></p>
+      <div className="refined-event-place"><MapPin size={17} aria-hidden="true" /><div><strong>{event.venue}</strong><p>{event.address}</p></div></div>
+      <div className="refined-event-actions">
+        <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="av-primary-button">Get directions <ArrowUpRight size={15} aria-hidden="true" /></a>
+        <CopyAddress address={`${event.venue}, ${event.address}`} />
       </div>
-      <p className="kicker mt-9 text-gold-deep">{event.label}</p>
-      <h3 className="display-serif mt-3 text-[2.75rem] leading-[.98] text-charcoal sm:text-5xl">{event.title}</h3>
-      <WeddingArt kind={eventKind === "ceremony" ? "mass" : "reception"} className="av-event-art" />
-      <div className="my-8 h-px w-full bg-line" />
-      <div className="space-y-5 text-sm leading-6">
-        <div className="flex items-start gap-4">
-          <Clock3 className="mt-0.5 h-[17px] w-[17px] shrink-0 text-sage-dark" strokeWidth={1.5} aria-hidden="true" />
-          <div className="min-w-0 flex-1">
-            <p className="font-semibold text-charcoal">{wedding.date.display}</p>
-            <p className="mt-1 font-semibold text-sage-dark">{event.time} <span className="font-normal text-muted">(Sri Lanka time)</span></p>
-            <div className="mt-3 flex flex-wrap items-start gap-2 border-l border-line px-3.5 py-3">
-              <Globe2 className="mt-0.5 h-4 w-4 shrink-0 text-sage-dark" strokeWidth={1.5} aria-hidden="true" />
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-[.14em] text-sage-dark">USA · {usZoneLabel}</p>
-                <p className="mt-1 font-semibold text-charcoal">{usTime.time} <span className="font-normal text-muted">· {usTime.date}</span></p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div className="flex items-start gap-4">
-          <MapPin className="mt-0.5 h-[17px] w-[17px] shrink-0 text-sage-dark" strokeWidth={1.5} aria-hidden="true" />
-          <div><p className="font-semibold text-charcoal">{event.venue}</p><p className="mt-1 text-muted">{event.address}</p></div>
-        </div>
-      </div>
-      <p className="mt-8 text-sm italic leading-7 text-muted">{event.note}</p>
-      {directionsUrl ? (
-        <a
-          className="mt-6 inline-flex min-h-10 items-center gap-2 self-start text-xs font-semibold uppercase tracking-wider text-sage-dark underline-offset-4 hover:underline"
-          href={directionsUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Directions <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-        </a>
-      ) : null}
-      <CalendarActions kind={eventKind} />
     </article>
   );
 }

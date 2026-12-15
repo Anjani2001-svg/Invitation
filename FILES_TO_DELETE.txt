@@ -1,0 +1,4 @@
+Remove these files from the previous Catholic updated project after applying this patch.
+public/church-entrance-poster.jpg
+public/church-entrance.mp4
+public/videos/intro.mp4

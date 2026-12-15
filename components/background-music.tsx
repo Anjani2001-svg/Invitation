@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Music2, Pause, Play } from "lucide-react";
 
-/** Mounted only after the intro is paused and removed, so audio cannot overlap it. */
+/** Optional, user-initiated background music. No autoplay or introductory video. */
 export function BackgroundMusic() {
   const audioRef = useRef<HTMLAudioElement>(null);
   const frameRef = useRef<number | null>(null);
@@ -20,7 +20,7 @@ export function BackgroundMusic() {
     const start = performance.now();
     function fade(now: number) {
       if (!audio || audio.paused) return;
-      audio.volume = Math.min(0.35, ((now - start) / 1400) * 0.35);
+      audio.volume = Math.max(0, Math.min(0.35, ((now - start) / 1400) * 0.35));
       if (now - start < 1400) frameRef.current = requestAnimationFrame(fade);
       else frameRef.current = null;
     }
@@ -30,20 +30,19 @@ export function BackgroundMusic() {
     const audio = audioRef.current;
     if (!audio || audio.error) return;
     audio.volume = 0;
-    // Browsers may require a fresh tap after the video ends. The control remains available.
+    // Play only in response to the guest pressing the music control.
     void audio.play().catch(() => { if (audio.paused) setPlaying(false); });
   }, []);
   useEffect(() => {
     const audio = audioRef.current;
-    startMusic();
     return () => { cancelFade(); audio?.pause(); };
-  }, [startMusic, cancelFade]);
+  }, [cancelFade]);
   return (
     <div className="av-music-control">
       <audio ref={audioRef} src="/music.mp3" preload="none" loop onPlaying={() => { setPlaying(true); fadeIn(); }} onPause={() => { cancelFade(); setPlaying(false); }} onError={() => { cancelFade(); setPlaying(false); setUnavailable(true); }} />
       <button type="button" disabled={unavailable} aria-label={unavailable ? "Wedding music unavailable" : playing ? "Pause background wedding music" : "Play background wedding music"} aria-pressed={playing} className="av-music-button" onClick={() => { if (playing) audioRef.current?.pause(); else startMusic(); }}>
         <Music2 size={17} aria-hidden="true" />
-        <span>{unavailable ? "Music unavailable" : playing ? "Music on" : "Play music"}</span>
+        <span className="refined-music-label">{unavailable ? "Unavailable" : playing ? "Music on" : "Music"}</span>
         {!unavailable && (playing ? <Pause size={14} aria-hidden="true" /> : <Play size={14} aria-hidden="true" />)}
       </button>
     </div>
