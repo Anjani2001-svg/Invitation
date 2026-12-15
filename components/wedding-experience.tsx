@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowDown, Church, Heart, Phone, ChevronDown, Globe2 } from "lucide-react";
 import { wedding, coupleNames } from "@/config/wedding";
 import { Countdown } from "@/components/countdown";
 import { EventCard } from "@/components/event-card";
-import { BotanicalSprig, TinyCross, DividerOrnament } from "@/components/ornaments";
+import { TinyCross, DividerOrnament } from "@/components/ornaments";
 import { Reveal } from "@/components/reveal";
 import { RsvpForm } from "@/components/rsvp-form";
 import { UsaTimeSelector } from "@/components/usa-time-selector";
@@ -13,12 +13,35 @@ import { getUsWeddingTime, type UsTimeZone } from "@/lib/us-time";
 import { getWeddingCalendarEvent } from "@/lib/calendar";
 import { OurStoryGallery } from "@/components/our-story-gallery";
 import { ProgrammeCarousel } from "@/components/programme-carousel";
-import { BackgroundMusic } from "@/components/background-music";
+import { BackgroundMusic, type BackgroundMusicHandle } from "@/components/background-music";
+import { EnvelopeOpening } from "@/components/envelope-opening";
 
 const NAV = [["#programme", "Celebration"], ["#rsvp", "RSVP"]] as const;
 
 export function WeddingExperience() {
   const [guest, setGuest] = useState("");
+  const [phase, setPhase] = useState<"closed" | "opening" | "open">("closed");
+  const musicRef = useRef<BackgroundMusicHandle>(null);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const startedRef = useRef(false);
+  const finishOpening = useCallback(() => setPhase("open"), []);
+  function openInvitation() {
+    if (startedRef.current) return;
+    startedRef.current = true;
+    // Keep the authorised audio start inside the envelope tap gesture.
+    musicRef.current?.start();
+    setPhase("opening");
+  }
+  useEffect(() => {
+    if (phase === "open") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      headingRef.current?.focus({ preventScroll: true });
+      return;
+    }
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => { document.body.style.overflow = previous; };
+  }, [phase]);
   const [usZone, setUsZone] = useState<UsTimeZone>("America/New_York");
   const massUs = getUsWeddingTime(getWeddingCalendarEvent("ceremony").startIso, usZone);
   const receptionUs = getUsWeddingTime(getWeddingCalendarEvent("reception").startIso, usZone);
@@ -29,33 +52,33 @@ export function WeddingExperience() {
   }, []);
 
   return (
-    <div id="top" className="invitation-page refined-invitation">
+    <div id="top" className="invitation-page refined-invitation editorial-invitation" data-opened={phase === "open"}>
       <div className="invitation-backdrop" aria-hidden="true" />
-      <div className="invitation-content">
+      <div className="invitation-content" inert={phase !== "open"}>
         <header className="refined-header">
           <div className="refined-header-inner">
             <a href="#home" className="refined-monogram display-serif" aria-label="Back to top">{wedding.bride[0]}<span>&amp;</span>{wedding.groom[0]}<TinyCross className="h-3 w-3 text-gold" /></a>
             <nav aria-label="Wedding sections" className="refined-nav">
               {NAV.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
             </nav>
-            <BackgroundMusic />
+            <BackgroundMusic ref={musicRef} />
           </div>
         </header>
 
         <main>
-          {/* The invitation is available immediately; no splash screen, video or opening gate. */}
+          {/* Only the supplied envelope precedes this photo-led invitation; no intro video. */}
           <section id="home" className="refined-hero">
             <div className="refined-hero-grid">
               <div className="refined-hero-copy">
-                <div className="hero-crest" aria-hidden="true"><BotanicalSprig className="hero-sprig hero-sprig-left" /><TinyCross className="h-6 w-6 text-gold-deep" /><BotanicalSprig className="hero-sprig hero-sprig-right" /></div>
-                <p className="kicker text-gold-deep">Together by God's grace</p>
-                <h1 className="display-serif refined-names">{wedding.bride}<span>&amp;</span>{wedding.groom}</h1>
+                <div className="hero-crest" aria-hidden="true"><TinyCross className="h-6 w-6 text-gold-deep" /></div>
+                <p className="kicker text-gold-deep">The wedding of</p>
+                <h1 ref={headingRef} tabIndex={-1} className="display-serif refined-names">{wedding.bride}<span>&amp;</span>{wedding.groom}</h1>
                 <p className="refined-date">{wedding.date.display}</p>
                 {guest ? <p className="refined-guest display-serif">Dear {guest},</p> : null}
                 <p className="refined-hero-line display-serif">We joyfully invite you to celebrate our marriage.</p>
                 <a href="#rsvp" className="refined-rsvp-cta">Kindly RSVP <Heart size={16} aria-hidden="true" /></a>
               </div>
-              <OurStoryGallery />
+              <OurStoryGallery active={phase !== "closed"} />
             </div>
             <a href="#invitation" className="refined-scroll-link">Discover our day <ArrowDown size={15} aria-hidden="true" /></a>
           </section>
@@ -116,6 +139,7 @@ export function WeddingExperience() {
           </div>
         </footer>
       </div>
+      {phase !== "open" ? <EnvelopeOpening opening={phase === "opening"} onOpen={openInvitation} onFinish={finishOpening} /> : null}
     </div>
   );
 }

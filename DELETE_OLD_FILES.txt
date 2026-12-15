@@ -1,0 +1,2 @@
+Remove these obsolete files after copying the changed files:
+public/music.mp3

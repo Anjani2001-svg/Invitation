@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/couple.jpg",
-        width: 1000,
-        height: 1350,
+        width: 1242,
+        height: 1629,
         alt: `Wedding portrait for ${coupleNames}`,
       },
     ],
@@ -58,7 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en" className={`${headings.variable} ${body.variable}`}>
       <head>
-        <link rel="preload" as="image" href="/images/image2.jpg" />
+        <link rel="preload" as="image" href="/envelope-olive.webp" />
       </head>
       <body className="bg-ivory font-sans text-charcoal antialiased">
         {children}

@@ -34,20 +34,22 @@ test('Google Calendar preserves both individual times and location', () => {
     assert.equal(url.searchParams.get('location'), event.location);
   }
 });
-test('compact invitation has direct entry and five ordered sections', () => {
+test('compact invitation preserves five ordered sections behind envelope', () => {
   const source = readFileSync(new URL('../components/wedding-experience.tsx', import.meta.url), 'utf8');
-  const anchors = ['id="home"', '<OurStoryGallery />', 'id="invitation"', '<Countdown />', 'id="programme"', 'id="location"', 'id="rsvp"', '<footer'];
+  const anchors = ['id="home"', '<OurStoryGallery active=', 'id="invitation"', '<Countdown />', 'id="programme"', 'id="location"', 'id="rsvp"', '<footer'];
   let prior = -1;
   for (const anchor of anchors) { const at = source.indexOf(anchor); assert.ok(at > prior, anchor); prior = at; }
   for (const obsolete of ['<video', 'envelope-button', 'Tap to open', '<iframe', 'wedding.programme.map']) assert.ok(!source.includes(obsolete), obsolete);
   assert.match(source, /<RsvpForm \/>/);
+  assert.match(source, /<EnvelopeOpening /);
+  assert.match(source, /inert=\{phase !== "open"\}/);
   assert.match(source, /<UsaTimeSelector/);
   assert.match(source, /<ProgrammeCarousel \/>/);
   assert.equal((source.match(/<EventCard /g)||[]).length, 2);
 });
-test('original couple portrait, soundtrack and RSVP endpoint remain; intro video removed', () => {
-  for (const path of ['public/images/image1.jpg', 'public/images/image2.jpg', 'public/couple.jpg', 'public/music.mp3', 'app/api/rsvp/route.ts']) assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), path);
-  for (const path of ['public/videos/intro.mp4', 'public/church-entrance.mp4', 'public/church-entrance-poster.jpg']) assert.ok(!existsSync(new URL(`../${path}`, import.meta.url)), path);
+test('original portrait, supplied envelope and RSVP endpoint remain; old music and video removed', () => {
+  for (const path of ['public/images/image1.jpg', 'public/images/image2.jpg', 'public/couple.jpg', 'public/envelope-olive.webp', 'app/api/rsvp/route.ts']) assert.ok(existsSync(new URL(`../${path}`, import.meta.url)), path);
+  for (const path of ['public/music.mp3', 'public/videos/intro.mp4', 'public/church-entrance.mp4', 'public/church-entrance-poster.jpg']) assert.ok(!existsSync(new URL(`../${path}`, import.meta.url)), path);
   assert.doesNotMatch(readFileSync(new URL('../app/layout.tsx', import.meta.url), 'utf8'), /church-entrance/);
 });
 test('compact RSVP preserves the optional phone field in the API contract', () => {
@@ -59,4 +61,28 @@ test('compact RSVP preserves the optional phone field in the API contract', () =
   assert.equal(declined.success, true);
   assert.equal(declined.data.guests, 0);
   assert.equal(validateRsvp({...base, guests: 6}).success, false);
+});
+
+
+test('editorial photo and text-free envelope remain accessible', () => {
+  const envelope = readFileSync(new URL('../components/envelope-opening.tsx', import.meta.url), 'utf8');
+  const gallery = readFileSync(new URL('../components/our-story-gallery.tsx', import.meta.url), 'utf8');
+  const css = readFileSync(new URL('../app/globals.css', import.meta.url), 'utf8');
+  assert.match(envelope, /aria-label="Open wedding invitation"/);
+  assert.match(envelope, /src="\/envelope-olive.webp"/);
+  assert.doesNotMatch(envelope, /<p[ >]|<span[ >]|Tap to open/);
+  assert.match(gallery, /<figcaption/);
+  assert.match(gallery, /object-contain/);
+  assert.doesNotMatch(gallery, /BotanicalSprig|av-photo-expand/);
+  assert.match(css, /aspect-ratio: 1242\/1629; border-radius: 3px/);
+});
+test('new song uses official service and optional authorised audio, not old recording', () => {
+  const music = readFileSync(new URL('../config/music.ts', import.meta.url), 'utf8');
+  const control = readFileSync(new URL('../components/background-music.tsx', import.meta.url), 'utf8');
+  assert.match(music, /The Vow \(Wedding Version\)/);
+  assert.match(music, /2026-08-07/);
+  assert.match(music, /NEXT_PUBLIC_WEDDING_MUSIC_URL/);
+  assert.match(control, /src=\{weddingMusic.audioUrl\}/);
+  assert.match(control, /src=\{weddingMusic.embedUrl\}/);
+  assert.doesNotMatch(control, /src="\/music.mp3"/);
 });
