@@ -16,6 +16,7 @@ import { ProgrammeCarousel } from "@/components/programme-carousel";
 import { BackgroundMusic, type BackgroundMusicHandle } from "@/components/background-music";
 import { EnvelopeOpening } from "@/components/envelope-opening";
 import { InvitationLinkCreator } from "@/components/invitation-link-creator";
+import { InvitationPetals } from "@/components/invitation-petals";
 import { readInvitationLink } from "@/lib/invitation-link";
 
 const NAV = [["#programme", "Celebration"], ["#rsvp", "RSVP"]] as const;
@@ -147,6 +148,7 @@ export function WeddingExperience() {
           </div>
         </footer>
       </div>
+      {phase === "open" ? <InvitationPetals /> : null}
       {phase !== "open" ? <EnvelopeOpening opening={phase === "opening"} onOpen={openInvitation} onFinish={finishOpening} /> : null}
     </div>
   );

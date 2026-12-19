@@ -439,7 +439,7 @@ section[id] { scroll-margin-top: 6rem; }
 .personalised-link-disclosure :is(summary,button,a):focus-visible { outline: 2px solid #858b60; outline-offset: 3px; }
 @media (max-width: 360px) { .personalised-link-actions { grid-template-columns: 1fr; } }
 
-/* Gentle paper-like entrances; never loop, bounce or add decorative particles. */
+/* Gentle paper-like entrances; no looping or bouncing. */
 @media (prefers-reduced-motion: no-preference) {
   .editorial-invitation[data-opened="true"] .refined-hero-copy { animation: none; }
   .editorial-invitation[data-opened="true"] .refined-hero-copy > * { animation: refined-enter .65s cubic-bezier(.22,.61,.36,1) both; }
@@ -455,4 +455,79 @@ section[id] { scroll-margin-top: 6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .personalised-link-chevron, .personalised-link-primary, .personalised-link-preview { transition: none; }
+}
+
+/* Supplied sage embroidery: a continuous, mirrored stationery edge.
+   Separate gutters preserve readable text and prevent covering form controls. */
+.editorial-invitation {
+  --lace-width: clamp(42px, 5.4vw, 82px);
+}
+.editorial-invitation .invitation-content {
+  padding-inline: var(--lace-width);
+}
+.editorial-invitation .invitation-content::before,
+.editorial-invitation .invitation-content::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  width: var(--lace-width);
+  z-index: 2;
+  pointer-events: none;
+  background-color: #f5f1eb;
+  background-image: url('/images/sage-lace-border.webp');
+  background-size: 100% auto;
+  background-position: left top;
+  background-repeat: repeat-y;
+  background-blend-mode: multiply;
+}
+.editorial-invitation .invitation-content::before { left: 0; }
+.editorial-invitation .invitation-content::after { right: 0; transform: scaleX(-1); }
+@media (max-width: 767px) {
+  .editorial-invitation { --lace-width: clamp(16px, 4.8vw, 34px); }
+}
+@media (max-width: 360px) {
+  .editorial-invitation { --lace-width: 13px; }
+  #top.editorial-invitation #home.refined-hero { padding-inline: 12px; }
+  #top.editorial-invitation main > .refined-section,
+  #top.editorial-invitation #invitation.refined-section,
+  #top.editorial-invitation #programme.refined-section,
+  #top.editorial-invitation #rsvp.refined-section,
+  .editorial-invitation .personalised-link-section { padding-inline: 12px; }
+  .editorial-invitation .refined-header-inner { padding-inline: 7px; gap: 6px; }
+  .editorial-invitation .refined-nav { gap: 8px; }
+  .editorial-invitation .refined-header .av-music-button { padding-inline: 6px; }
+}
+
+/* A brief ivory petal welcome, placed near the borders rather than over text.
+   GPU-friendly transform/opacity only; no endless rain or interaction capture. */
+.invitation-petals {
+  position: fixed;
+  inset: 0;
+  z-index: 32;
+  pointer-events: none;
+  overflow: hidden;
+}
+.invitation-petal {
+  position: absolute;
+  left: var(--petal-x);
+  top: var(--petal-y);
+  width: var(--petal-size);
+  opacity: 0;
+  animation: invitation-petal-drift var(--petal-duration) linear var(--petal-delay) 1 both;
+}
+.invitation-petal svg { display: block; width: 100%; height: auto; }
+@keyframes invitation-petal-drift {
+  0%   { opacity: 0; transform: translate3d(0, -16px, 0) rotate(-18deg); }
+  15%  { opacity: .76; }
+  45%  { opacity: .76; transform: translate3d(var(--petal-drift), 18vh, 0) rotate(20deg); }
+  72%  { opacity: .65; }
+  100% { opacity: 0; transform: translate3d(calc(var(--petal-drift) * -.45), 40vh, 0) rotate(var(--petal-turn)); visibility: hidden; }
+}
+@media (max-width: 767px) {
+  .invitation-petal:nth-child(n+5) { display: none; }
+  .invitation-petal { width: calc(var(--petal-size) * .85); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .invitation-petals { display: none; }
+  .invitation-petal { animation: none; }
 }
