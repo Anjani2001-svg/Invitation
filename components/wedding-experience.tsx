@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ArrowDown, Church, Heart, Phone, ChevronDown, Globe2 } from "lucide-react";
 import { wedding, coupleNames } from "@/config/wedding";
 import { Countdown } from "@/components/countdown";
@@ -15,11 +15,23 @@ import { OurStoryGallery } from "@/components/our-story-gallery";
 import { ProgrammeCarousel } from "@/components/programme-carousel";
 import { BackgroundMusic, type BackgroundMusicHandle } from "@/components/background-music";
 import { EnvelopeOpening } from "@/components/envelope-opening";
+import { InvitationLinkCreator } from "@/components/invitation-link-creator";
+import { readInvitationLink } from "@/lib/invitation-link";
 
 const NAV = [["#programme", "Celebration"], ["#rsvp", "RSVP"]] as const;
 
+// Keep the initial server render neutral; resolve the URL before displaying host tools.
+function subscribeToLocation(callback: () => void) {
+  window.addEventListener("popstate", callback);
+  return () => window.removeEventListener("popstate", callback);
+}
+const getLocationSearch = () => window.location.search;
+const getServerSearch = () => null;
+
 export function WeddingExperience() {
-  const [guest, setGuest] = useState("");
+  const search = useSyncExternalStore<string | null>(subscribeToLocation, getLocationSearch, getServerSearch);
+  const invitation = search === null ? null : readInvitationLink(search);
+  const guest = invitation?.guestName ?? "";
   const [phase, setPhase] = useState<"closed" | "opening" | "open">("closed");
   const musicRef = useRef<BackgroundMusicHandle>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -45,11 +57,6 @@ export function WeddingExperience() {
   const [usZone, setUsZone] = useState<UsTimeZone>("America/New_York");
   const massUs = getUsWeddingTime(getWeddingCalendarEvent("ceremony").startIso, usZone);
   const receptionUs = getUsWeddingTime(getWeddingCalendarEvent("reception").startIso, usZone);
-
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    setGuest((q.get("guest") ?? q.get("to") ?? "").slice(0, 80));
-  }, []);
 
   return (
     <div id="top" className="invitation-page refined-invitation editorial-invitation" data-opened={phase === "open"}>
@@ -125,8 +132,9 @@ export function WeddingExperience() {
 
           <section id="rsvp" className="refined-section refined-rsvp">
             <Reveal className="refined-section-heading"><p className="kicker text-gold-deep">The pleasure of your company</p><h2 className="display-serif">Kindly RSVP</h2><p>{wedding.rsvp.deadline}</p></Reveal>
-            <div className="refined-rsvp-panel"><RsvpForm /></div>
+            <Reveal className="refined-rsvp-panel"><RsvpForm key={guest} initialName={guest} /></Reveal>
           </section>
+          {invitation && !invitation.isPersonalised ? <InvitationLinkCreator /> : null}
         </main>
 
         <footer className="refined-footer text-center">

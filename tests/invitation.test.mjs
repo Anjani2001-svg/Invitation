@@ -40,7 +40,7 @@ test('compact invitation preserves five ordered sections behind envelope', () =>
   let prior = -1;
   for (const anchor of anchors) { const at = source.indexOf(anchor); assert.ok(at > prior, anchor); prior = at; }
   for (const obsolete of ['<video', 'envelope-button', 'Tap to open', '<iframe', 'wedding.programme.map']) assert.ok(!source.includes(obsolete), obsolete);
-  assert.match(source, /<RsvpForm \/>/);
+  assert.match(source, /<RsvpForm key=\{guest\} initialName=\{guest\} \/>/);
   assert.match(source, /<EnvelopeOpening /);
   assert.match(source, /inert=\{phase !== "open"\}/);
   assert.match(source, /<UsaTimeSelector/);

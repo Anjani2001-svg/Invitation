@@ -8,8 +8,8 @@ import { wedding } from "@/config/wedding";
 
 type Status = "idle" | "submitting" | "success";
 
-export function RsvpForm() {
-  const [name, setName] = useState("");
+export function RsvpForm({ initialName = "" }: { initialName?: string }) {
+  const [name, setName] = useState(initialName);
   const [attending, setAttending] = useState<Attendance | "">("");
   const [guests, setGuests] = useState(1);
   const [message, setMessage] = useState("");
@@ -61,7 +61,7 @@ export function RsvpForm() {
   }
 
   function reset() {
-    setName("");
+    setName(initialName);
     setAttending("");
     setGuests(1);
     setMessage("");
@@ -73,7 +73,7 @@ export function RsvpForm() {
 
   if (status === "success") {
     return (
-      <div className="flex min-h-[300px] flex-col items-center justify-center px-4 py-8 text-center" role="status" aria-live="polite">
+      <div className="rsvp-field-reveal flex min-h-[300px] flex-col items-center justify-center px-4 py-8 text-center" role="status" aria-live="polite">
         <span className="flex h-18 w-18 items-center justify-center rounded-sm text-sage-dark">
           <CheckCircle2 className="h-9 w-9" strokeWidth={1.3} aria-hidden="true" />
         </span>
@@ -149,7 +149,7 @@ export function RsvpForm() {
       </fieldset>
 
       {attending === "Yes" ? (
-        <div>
+        <div className="rsvp-field-reveal">
           <label htmlFor="rsvp-guests" className="mb-2.5 block text-xs font-semibold tracking-wide text-charcoal">Number of guests <span className="text-gold">*</span></label>
           <select
             id="rsvp-guests"
