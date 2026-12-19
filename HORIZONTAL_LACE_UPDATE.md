@@ -1,3 +1,5 @@
+> Historical revision: fixed trim and navigation behaviour are superseded by MOBILE_BORDER_FIX.md.
+
 > The four-sided lace design in `FOUR_SIDED_LACE_UPDATE.md` supersedes the side-border removal described below.
 
 # Horizontal olive lace and continuous petals

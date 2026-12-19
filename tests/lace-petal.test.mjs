@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
-test('supplied olive lace is fixed horizontally at both viewport edges, with responsive safe space', () => {
+test('supplied olive lace frames the actual document without floating over content', () => {
   const css = read('app/globals.css');
   const asset = readFileSync(new URL('../public/images/olive-lace-trim.webp', import.meta.url));
   assert.equal(asset.toString('ascii', 8, 12), 'WEBP');
@@ -12,8 +12,10 @@ test('supplied olive lace is fixed horizontally at both viewport edges, with res
   assert.match(css, /background-image: url\('\/images\/olive-lace-trim\.webp'\)/);
   assert.match(css, /background-repeat: repeat-x/);
   assert.match(css, /\[data-opened="true"\]::after \{ bottom: 0; transform: scaleY\(-1\); \}/);
-  assert.match(css, /\[data-opened="true"\]::after \{[^}]*position: fixed;/);
-  assert.match(css, /\[data-opened="true"\] \.refined-header \{ top: var\(--lace-height\); \}/);
+  assert.match(css, /\[data-opened="true"\]::after \{[^}]*position: absolute;/);
+  assert.doesNotMatch(css, /\[data-opened="true"\]::after \{[^}]*position: fixed;/);
+  assert.match(css, /\[data-opened="true"\] \.refined-header \{[^}]*position: relative;[^}]*top: auto;[^}]*background: #f5f1eb;/);
+  assert.match(css, /\.invitation-content::after \{[^}]*inset-block: var\(--lace-height\);/);
   assert.match(css, /--lace-height: 16px/);
 
 });

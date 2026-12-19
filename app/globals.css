@@ -457,8 +457,8 @@ section[id] { scroll-margin-top: 6rem; }
   .personalised-link-chevron, .personalised-link-primary, .personalised-link-preview { transition: none; }
 }
 
-/* Both supplied lace designs: fixed olive top/bottom trim and continuous,
-   mirrored sage embroidery down the sides in dedicated content gutters. */
+/* A continuous stationery frame around the document, not the viewport.
+   No fixed horizontal strips or floating navigation over the invitation. */
 .editorial-invitation {
   --lace-height: clamp(20px, 2.7vw, 34px);
   --lace-width: clamp(42px, 5.4vw, 82px);
@@ -467,12 +467,12 @@ section[id] { scroll-margin-top: 6rem; }
   padding-block: var(--lace-height);
   padding-inline: var(--lace-width);
 }
-/* The horizontal trim sits above the side embroidery at the corners. */
+/* Stop the side embroidery at the inner edge of each horizontal trim. */
 .editorial-invitation[data-opened="true"] .invitation-content::before,
 .editorial-invitation[data-opened="true"] .invitation-content::after {
   content: "";
   position: absolute;
-  inset-block: 0;
+  inset-block: var(--lace-height);
   width: var(--lace-width);
   z-index: 2;
   pointer-events: none;
@@ -488,7 +488,7 @@ section[id] { scroll-margin-top: 6rem; }
 .editorial-invitation[data-opened="true"]::before,
 .editorial-invitation[data-opened="true"]::after {
   content: "";
-  position: fixed;
+  position: absolute;
   inset-inline: 0;
   height: var(--lace-height);
   z-index: 40;
@@ -502,17 +502,24 @@ section[id] { scroll-margin-top: 6rem; }
 }
 .editorial-invitation[data-opened="true"]::before { top: 0; }
 .editorial-invitation[data-opened="true"]::after { bottom: 0; transform: scaleY(-1); }
-.editorial-invitation[data-opened="true"] .refined-header { top: var(--lace-height); }
+/* Keep the navigation in the page flow so it cannot obscure content during
+   iOS Safari toolbar changes, scrolling, or keyboard focus. */
+.editorial-invitation[data-opened="true"] .refined-header {
+  position: relative;
+  top: auto;
+  background: #f5f1eb;
+}
 #top.editorial-invitation[data-opened="true"] #home.refined-hero {
-  min-height: calc(100svh - 62px - 2 * var(--lace-height));
+  min-height: calc(100svh - 62px - var(--lace-height));
+  scroll-margin-top: 12px;
 }
 #top.editorial-invitation main > .refined-section,
 #top.editorial-invitation .refined-anchor,
 #top.editorial-invitation .refined-venues {
-  scroll-margin-top: calc(76px + var(--lace-height));
+  scroll-margin-top: 12px;
 }
 .editorial-invitation :is(input, textarea, select, button, a):focus-visible {
-  scroll-margin-block: calc(80px + var(--lace-height)) calc(18px + var(--lace-height));
+  scroll-margin-block: 16px;
 }
 @media (max-width: 767px) {
   .editorial-invitation { --lace-height: 20px; --lace-width: clamp(16px, 4.8vw, 34px); }

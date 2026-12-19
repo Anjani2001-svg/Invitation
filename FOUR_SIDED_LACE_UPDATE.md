@@ -1,3 +1,5 @@
+> Historical revision: fixed trim and navigation behaviour are superseded by MOBILE_BORDER_FIX.md.
+
 # Four-sided lace border
 
 This revision restores the original sage-green floral embroidery along both sides of the opened invitation while retaining the fixed dark-olive top and bottom lace trims. The two designs meet at the corners, with horizontal trim layered above the side embroidery. Side borders use their original mirrored image and responsive widths, reserving dedicated space outside the content. The envelope, continuous ivory petals, framed photo, personalised links, RSVP, music, and all other application code remain unchanged.
