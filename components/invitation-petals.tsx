@@ -1,25 +1,24 @@
 import type { CSSProperties } from "react";
 
-// Fixed, hand-placed paths: no random positions, particle library, or render loop.
-// Each petal drifts once and finishes within 4.8 seconds of opening.
+// Sparse, hand-positioned petals drift continuously along the page edges.
+// CSS-only movement: no random spawning, render loops or particle dependencies.
 const petals = [
-  { x: "3%",  y: "-2%", size: 19, drift:  13, turn: -65, delay: 0.08, duration: 4.4 },
-  { x: "96%", y: "6%",  size: 16, drift: -18, turn:  80, delay: 0.38, duration: 4.2 },
-  { x: "6%",  y: "31%", size: 14, drift: -11, turn:  45, delay: 0.72, duration: 3.9 },
-  { x: "92%", y: "38%", size: 20, drift:  20, turn: -75, delay: 0.54, duration: 4.1 },
-  { x: "9%",  y: "12%", size: 16, drift: -24, turn: -48, delay: 0.42, duration: 4.3 },
-  { x: "89%", y: "-3%", size: 18, drift:  16, turn:  65, delay: 0.95, duration: 3.8 },
-  { x: "4%",  y: "54%", size: 13, drift:  17, turn:  40, delay: 0.19, duration: 4.2 },
-  { x: "97%", y: "57%", size: 15, drift: -14, turn: -55, delay: 0.78, duration: 4.0 },
+  { x: "3%",  size: 19, drift:  13, turn: -65, delay: -1.2, duration: 15.6 },
+  { x: "96%", size: 16, drift: -18, turn:  80, delay: -8.3, duration: 17.2 },
+  { x: "7%",  size: 14, drift: -11, turn:  45, delay: -11.7, duration: 16.4 },
+  { x: "92%", size: 20, drift:  20, turn: -75, delay: -3.1, duration: 18.1 },
+  { x: "12%", size: 16, drift: -24, turn: -48, delay: -9.0, duration: 19.3 },
+  { x: "87%", size: 18, drift:  16, turn:  65, delay: -14.2, duration: 18.7 },
+  { x: "4%",  size: 13, drift:  17, turn:  40, delay: -6.4, duration: 20.2 },
+  { x: "97%", size: 15, drift: -14, turn: -55, delay: -12.6, duration: 21.0 },
 ] as const;
 
-export function InvitationPetals() {
+export function InvitationPetals({ paused = false }: { paused?: boolean }) {
   return (
-    <div className="invitation-petals" aria-hidden="true">
+    <div className="invitation-petals" data-paused={paused} aria-hidden="true">
       {petals.map((petal, i) => (
         <span key={i} className="invitation-petal" style={{
           "--petal-x": petal.x,
-          "--petal-y": petal.y,
           "--petal-size": `${petal.size}px`,
           "--petal-drift": `${petal.drift}px`,
           "--petal-turn": `${petal.turn}deg`,

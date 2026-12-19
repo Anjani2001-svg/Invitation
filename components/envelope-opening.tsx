@@ -2,7 +2,6 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { coupleNames } from "@/config/wedding";
 
 /** Closed artwork is untouched; opening animates individual paper layers, never the whole envelope. */
 export function EnvelopeOpening({ opening, onOpen, onFinish }: {
@@ -17,7 +16,7 @@ export function EnvelopeOpening({ opening, onOpen, onFinish }: {
   useEffect(() => {
     if (!opening) return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const timer = window.setTimeout(onFinish, reduced ? 0 : 2350);
+    const timer = window.setTimeout(onFinish, reduced ? 0 : 1600);
     return () => window.clearTimeout(timer);
   }, [opening, onFinish]);
 
@@ -26,12 +25,6 @@ export function EnvelopeOpening({ opening, onOpen, onFinish }: {
       <button ref={buttonRef} type="button" className="editorial-envelope-trigger" aria-label="Open wedding invitation" aria-disabled={opening} onClick={() => { if (!opening) onOpen(); }}>
         <span className="envelope-paper-scene" aria-hidden="true">
           <span className="envelope-lining" />
-          <span className="envelope-card">
-            <span className="envelope-card-border">
-              <svg viewBox="0 0 28 40" width="20" height="28" fill="none" aria-hidden="true"><path d="M14 2v36M4 13h20" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" /></svg>
-              <span className="envelope-card-names display-serif">{coupleNames}</span>
-            </span>
-          </span>
           <span className="envelope-pocket" />
           <span className="envelope-hinged-flap">
             <span className="envelope-flap-face"><span className="envelope-flap-art" /><span className="envelope-wax-seal" /></span>

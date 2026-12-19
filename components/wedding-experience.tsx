@@ -34,6 +34,7 @@ export function WeddingExperience() {
   const invitation = search === null ? null : readInvitationLink(search);
   const guest = invitation?.guestName ?? "";
   const [phase, setPhase] = useState<"closed" | "opening" | "open">("closed");
+  const [petalsPaused, setPetalsPaused] = useState(false);
   const musicRef = useRef<BackgroundMusicHandle>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const startedRef = useRef(false);
@@ -146,9 +147,10 @@ export function WeddingExperience() {
           <div className="refined-contacts">
             {wedding.contacts.map((c) => <a key={c.tel} href={`tel:${c.tel}`}><Phone size={15} aria-hidden="true" />{c.label}</a>)}
           </div>
+          <button type="button" className="petal-motion-control" onClick={() => setPetalsPaused((paused) => !paused)}>{petalsPaused ? "Resume petals" : "Pause petals"}</button>
         </footer>
       </div>
-      {phase === "open" ? <InvitationPetals /> : null}
+      {phase === "open" ? <InvitationPetals paused={petalsPaused} /> : null}
       {phase !== "open" ? <EnvelopeOpening opening={phase === "opening"} onOpen={openInvitation} onFinish={finishOpening} /> : null}
     </div>
   );

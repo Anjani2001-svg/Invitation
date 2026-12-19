@@ -75,12 +75,14 @@ test('editorial photo and text-free envelope remain accessible', () => {
   assert.match(css, /@keyframes envelope-flap-unfold/);
   assert.match(css, /transform-origin: 50% 0%/);
   assert.match(css, /rotateX\(175deg\)/);
-  assert.match(css, /@keyframes envelope-card-rise/);
+  assert.doesNotMatch(envelope, /envelope-card|coupleNames/);
+  assert.doesNotMatch(css, /envelope-card-rise|\.envelope-card/);
   assert.doesNotMatch(css, /@keyframes editorial-envelope-open/);
   assert.match(gallery, /<figcaption/);
   assert.match(gallery, /object-contain/);
   assert.doesNotMatch(gallery, /BotanicalSprig|av-photo-expand/);
-  assert.match(css, /aspect-ratio: 1242\/1629; border-radius: 3px/);
+  assert.match(css, /aspect-ratio: 1242\/1629; border-radius: 0/);
+  assert.match(css, /\.refined-portrait-frame \{[^}]*border: 3px solid #656b48/);
 });
 test('bundled background music is available on opening; external player removed', () => {
   const music = readFileSync(new URL('../config/music.ts', import.meta.url), 'utf8');

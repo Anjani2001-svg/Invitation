@@ -1,3 +1,5 @@
+> Superseded by `HORIZONTAL_LACE_UPDATE.md`. This file documents the previous version.
+
 # Sage lace and ivory petal welcome
 
 This is based on the working personalised invitation version. The envelope, photographs, colours, music, schedule, RSVP fields/API and invitation link logic have been retained.
